@@ -25,7 +25,7 @@ The toolkit has three parts:
 | Part | What it does | Where it lives |
 | --- | --- | --- |
 | **Orca plugin** | A graph of tasks and memory, plus a hierarchy view of the memory files, in an Orca panel | this repository (root) |
-| **MCP server** | Tools for tasks, sessions and memory (`task_*`, `session_*`, `memory_*`) | the TaskMem core repository |
+| **MCP server** (self-hosted) | Tools for tasks, sessions and memory (`task_*`, `session_*`, `memory_*`). A local program your AI client starts on your computer, not a hosted service: no account, cloud or API key | the TaskMem core repository |
 | **AI skills** | Agent instructions (`taskmem` skill) for using the server well | the TaskMem core repository, `skill/` |
 
 The plugin must stay at the root of this repository: the Orca plugin directory lists a community
