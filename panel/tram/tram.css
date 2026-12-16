@@ -1,0 +1,373 @@
+/* TRAM panel. Chrome colours come from Orca's --orca-* theme variables (fallbacks for the browser
+   harness); the graph and state colours come from the active theme (themes.js) as --t-* vars. */
+:root {
+  --bg: var(--orca-background, #1e1e1e);
+  --fg: var(--orca-foreground, #e6e6e6);
+  --card: var(--orca-card, #252526);
+  --muted: var(--orca-muted-foreground, #9a9a9a);
+  --border: var(--orca-border, #3a3a3a);
+  --accent: var(--orca-accent, #2f3540);
+  --ring: var(--orca-ring, #4c8dff);
+  --radius: var(--orca-radius, 6px);
+  --stage-bg: var(--bg);
+  font-family: var(--orca-font-sans, system-ui, sans-serif);
+  /* The Text size setting scales every rem (prefs.js sets --text-scale; 1 = 12 px). */
+  font-size: calc(12px * var(--text-scale, 1));
+  color-scheme: light dark;
+}
+html.light { --bg: var(--orca-background, #ffffff); --fg: var(--orca-foreground, #1f1f1f); --card: var(--orca-card, #f6f6f6);
+  --muted: var(--orca-muted-foreground, #666); --border: var(--orca-border, #d8d8d8); --accent: var(--orca-accent, #e8ecf3); }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); overflow: hidden; }
+body { display: flex; flex-direction: column; position: relative; overflow-y: auto; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--ring); outline-offset: 1px; }
+input[type="text"], input[type="search"], select { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: .25rem .5rem; min-width: 0; }
+
+/* Toolbars and buttons */
+.bar { display: flex; gap: .25rem; padding: .4167rem .5rem; border-bottom: 1px solid var(--border); align-items: center; flex: none; }
+.bar.small { padding: .25rem .3333rem; flex-wrap: wrap; }
+.bar #search { flex: 1; min-width: 5rem; }
+.bar select { max-width: 11.6667rem; }
+.name { width: 6rem; }
+.sep { width: 1px; height: 1.5rem; background: var(--border); margin: 0 .25rem; flex: none; }
+button.icon { display: inline-grid; place-items: center; width: 2.1667rem; height: 2.1667rem; padding: 0; border: 1px solid transparent;
+  border-radius: var(--radius); background: transparent; cursor: pointer; flex: none; }
+button.icon:hover:not([disabled]), button.icon[aria-expanded="true"], button.icon[aria-checked="true"] { background: var(--accent); }
+button.icon[aria-checked="true"] { border-color: var(--ring); }
+button.icon[aria-pressed="true"] { background: var(--accent); border-color: var(--ring); }
+button.icon[disabled] { opacity: .35; cursor: default; }
+/* Icons grow with the Text size too (16 px at 100%). */
+button.icon svg { width: 1.3333rem; height: 1.3333rem; }
+button.icon.tiny { width: 1.5rem; height: 1.5rem; }
+button.icon.tiny svg { width: 1.0833rem; height: 1.0833rem; }
+button.icon.reach { border-color: var(--border); }
+.ic { display: inline-grid; place-items: center; flex: none; }
+.ic svg { width: 1.1667rem; height: 1.1667rem; }
+.radios { display: inline-flex; gap: 2px; }
+.row { display: flex; gap: .3333rem; align-items: center; }
+.row.end { justify-content: flex-end; }
+.grow { flex: 1; min-width: 0; }
+
+/* Panes: tree and note on top, graph below */
+/* The panes keep 18rem (tree, graph bar, graph); when the header, a drawer and the footer leave less (200%
+   UI zoom, large Text size), the page scrolls instead of the panes drawing over the footer. */
+.panes { flex: 1; min-height: 18rem; display: flex; flex-direction: column; container: panes / inline-size; overflow: hidden; }
+.top { flex: 0 0 45%; min-height: 5rem; display: flex; overflow: hidden; }
+.pane { min-width: 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+.tree-pane { flex: 0 0 55%; }
+.note { flex: 1; overflow: auto; background: var(--card); padding: .6667rem .8333rem; display: block; }
+.stage-wrap { flex: 1; min-height: 5rem; position: relative; display: flex; }
+.stage { flex: 1; min-width: 0; min-height: 5rem; position: relative; background: var(--stage-bg); }
+.graph-bar { border-top: 0; flex-wrap: nowrap; }
+.bar-title { color: var(--muted); font-size: .9167rem; padding-left: 2px; }
+/* Top pane modes: tree and note side by side, the tree only, or the note only. */
+.top.mode-tree .note, .top.mode-tree .gutter.x, .top.mode-note .tree-pane, .top.mode-note .gutter.x { display: none; }
+.top.mode-tree .tree-pane { flex: 1 1 auto !important; }
+.gutter { flex: none; background: var(--border); position: relative; z-index: 2; }
+.gutter.x { width: 1px; cursor: col-resize; }
+.gutter.y { height: 1px; cursor: row-resize; }
+.gutter::after { content: ""; position: absolute; inset: -3px; }
+.gutter:hover, .gutter:focus-visible { background: var(--ring); }
+/* Narrow (in text units, so a larger Text size switches sooner): the note goes under the tree. */
+@container panes (max-width: 31.6667rem) {
+  .top { flex-direction: column; }
+  .gutter.x { display: none; }
+  .tree-pane, .note { flex: 1 1 50% !important; }
+  /* The tree keeps its toolbar and a few rows when a note is open; the note scrolls. */
+  .top:not(.mode-note) .tree-pane { min-height: min(12rem, 65%); }
+  /* Short too (200% UI zoom): the stacked top pane keeps room for its bars and some rows; the graph gives way. */
+  .top:not(.mode-note) { min-height: min(17rem, 60%); }
+  .note { min-height: 3rem; }
+  /* No note open: its placeholder takes one line, so the tree keeps the room. */
+  .top:not(.mode-note) .note:has(> .empty-note) { flex: 0 0 auto !important; }
+  .top:not(.mode-note) .note > .empty-note { grid-auto-flow: column; padding: .25rem 0; }
+  .top:not(.mode-note) .note > .empty-note p { margin: 0; }
+}
+
+/* Tree */
+.tree { flex: 1; overflow: auto; padding: 2px 0; outline: none; }
+.tree .row { display: flex; align-items: center; gap: .25rem; height: 1.8333rem; padding-right: .5rem; cursor: pointer; white-space: nowrap; }
+.tree .row:hover { background: var(--accent); }
+.tree .row.sel { background: var(--accent); box-shadow: inset 2px 0 var(--ring); }
+/* Keyboard focus: a 2px ring on the selected row, or on the whole tree while no row is selected. */
+.tree:focus-visible .row.sel { outline: 2px solid var(--ring); outline-offset: -2px; }
+.tree:focus-visible:not(:has(.row.sel)) { outline: 2px solid var(--ring); outline-offset: -2px; }
+.tree .row.faded .label { color: var(--muted); font-style: italic; }
+.tree .spacer { width: 1.5rem; flex: none; }
+.tree input[type="checkbox"] { margin: 0; flex: none; }
+.tree .label { overflow: hidden; text-overflow: ellipsis; }
+.tree .count { color: var(--muted); font-size: .8333rem; margin-left: auto; padding-left: .5rem; }
+.pad { padding: .6667rem; }
+
+/* Status, search results, drawers */
+.footer { flex: none; min-width: 0; }
+/* Vault split (footer.js): TaskMem agents write to another vault than the one shown. Empty: no height. */
+:root { --warn: #e3b341; }
+html.light { --warn: #9a6700; }
+.split { display: flex; gap: .4167rem; align-items: baseline; padding: .25rem .6667rem; border-top: 1px solid var(--warn);
+  background: color-mix(in srgb, var(--warn) 16%, var(--bg)); color: var(--fg); line-height: 1.35; }
+.split:empty { display: block; padding: 0; border: 0; }
+.split-mark { color: var(--warn); font-weight: 700; flex: none; }
+/* After a vault switch (vault-notice.js): "Switched to … · Undo" for 5 minutes. Empty: no height. */
+.vault-notice { display: flex; gap: .25rem; align-items: baseline; padding: .25rem .6667rem; border-top: 1px solid var(--border);
+  background: var(--card); color: var(--fg); line-height: 1.35; }
+.vault-notice:empty { display: block; padding: 0; border: 0; }
+.vault-notice .undo { font: inherit; color: inherit; background: none; border: 1px solid var(--border); border-radius: 4px; padding: 0 .4167rem; cursor: pointer; text-decoration: underline; }
+.vault-notice .undo:hover { background: var(--accent); }
+.vault-notice .undo:focus-visible { outline: 2px solid var(--ring); outline-offset: 1px; }
+#vault-mode.split-warn button.icon { position: relative; }
+#vault-mode.split-warn button.icon[aria-checked="true"] { border-color: var(--warn); box-shadow: inset 0 -3px 0 var(--warn); }
+#vault-mode.split-warn button.icon[aria-checked="true"]::after { content: ""; position: absolute; top: 2px; right: 2px; width: .5rem; height: .5rem;
+  border-radius: 50%; background: var(--warn); box-shadow: 0 0 0 1.5px var(--bg); }
+.status { padding: .25rem .6667rem; color: var(--muted); border-top: 1px solid var(--border); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: none; }
+/* The results hang under the header however many rows it wraps to (.head is their positioned box). */
+.head { position: relative; flex: none; }
+.results { list-style: none; margin: 0; padding: .3333rem; position: absolute; top: calc(100% + 2px); left: .5rem; right: .5rem; z-index: 6;
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); max-height: 50vh; overflow: auto; }
+.results li { padding: .3333rem .5rem; border-radius: 4px; cursor: pointer; display: flex; gap: .5rem; align-items: center; }
+.results li[aria-selected="true"], .results li:hover { background: var(--accent); }
+/* Narrow: a long type label takes at most half the row, so the title never shrinks to nothing. */
+.results .kind { color: var(--muted); font-size: .9167rem; flex: none; max-width: 50%; margin-left: auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.results .title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 0 1 auto; min-width: 0; }
+.drawer { container: drawer / inline-size; padding: .6667rem; border-bottom: 1px solid var(--border); background: var(--card); max-height: 60%; overflow: auto; flex: none; }
+.drawer h3 { margin: .5rem 0 .3333rem; font-size: .9167rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.setbar { display: flex; gap: .25rem; align-items: center; flex-wrap: wrap; margin-bottom: .5rem; }
+.hint, .meta { color: var(--muted); font-size: .9167rem; }
+.legend-row { display: flex; gap: .5rem; align-items: center; padding: 1px 0; }
+.swatch { width: .9167rem; height: .9167rem; border-radius: 50%; flex: none; display: inline-block; }
+.shape { width: 1rem; height: 1rem; flex: none; background: var(--muted); }
+.shape.circle { border-radius: 50%; }
+.shape.square { border-radius: 3px; }
+.shape.diamond { transform: rotate(45deg) scale(.8); }
+.shape.triangle { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+/* Graph legend: an overlay in the stage's bottom-left corner (legend.js) */
+.graph-legend { position: absolute; left: .5rem; bottom: .5rem; z-index: 3; max-width: min(21.6667rem, calc(100% - 1rem));
+  max-height: min(70%, calc(100% - 1rem)); overflow: auto; padding: .3333rem .5rem; font-size: .9167rem; background: var(--card);
+  border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 1px 4px color-mix(in srgb, var(--fg) 15%, transparent); }
+.graph-legend .lg-close { float: right; margin: 0 -3px 0 .3333rem; }
+.lg-items { display: flex; flex-wrap: wrap; gap: 1px .6667rem; align-items: center; }
+.lg-items + .lg-items { margin-top: .25rem; padding-top: .25rem; border-top: 1px solid var(--border); }
+.lg-h { font-size: .8333rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.lg-item { display: inline-flex; align-items: center; gap: .3333rem; white-space: nowrap; padding: 0 2px; border-radius: 3px; }
+.lg-item:hover { background: var(--accent); }
+.lg-note { color: var(--muted); }
+.lg-node { display: inline-grid; place-items: center; width: 1.25rem; height: 1.25rem; flex: none; }
+.lg-node > * { grid-area: 1 / 1; }
+.lg-node .shape { width: 1.25rem; height: 1.25rem; }
+.lg-glyph .ic svg { width: .75rem; height: .75rem; }
+.lg-node.triangle .lg-glyph { transform: translateY(2px); }
+.lg-node.triangle .lg-glyph .ic svg { width: .5833rem; height: .5833rem; }
+.lg-line { width: 1.3333rem; border-radius: 1px; flex: none; }
+.lg-ring { display: inline-grid; place-items: center; width: 1.25rem; height: 1.25rem; border: 1.5px solid; border-radius: 50%; flex: none; }
+.lg-ring .swatch { width: .5833rem; height: .5833rem; }
+kbd { border: 1px solid var(--border); border-radius: 3px; padding: 0 .3333rem; font-family: var(--orca-font-mono, monospace); }
+
+/* Filter matrix */
+.matrix { border-collapse: collapse; }
+.matrix th, .matrix td { padding: 1px; text-align: center; }
+.matrix td.empty input { opacity: .45; }
+.matrix th[scope="row"] { text-align: left; }
+.rowhead { display: flex; gap: .5rem; align-items: center; background: none; border: 1px solid transparent; border-radius: var(--radius);
+  padding: 2px .5rem; cursor: pointer; white-space: nowrap; width: 100%; }
+.rowhead:hover { background: var(--accent); }
+.matrix input[type="checkbox"] { width: 1.25rem; height: 1.25rem; margin: .3333rem; cursor: pointer; }
+/* A narrow drawer: long state names wrap; at a larger Text size the boxes grow and their spacing shrinks (4 px at 100 %, 2 px at 150 %). */
+@container drawer (max-width: 34rem) {
+  .matrix input[type="checkbox"] { margin: max(1px, calc(4px * (2 - var(--text-scale, 1)))); }
+  .rowhead { white-space: normal; text-align: left; }
+  .matrix thead button.icon, .matrix tr:first-child button.icon { width: 1.5rem; }
+}
+
+/* Themes */
+.theme-list { display: flex; flex-direction: column; gap: 1px; margin-bottom: .5rem; }
+.theme-row { display: flex; gap: .5rem; align-items: center; padding: 2px .3333rem; border-radius: var(--radius); cursor: pointer; }
+.theme-row:hover { background: var(--accent); }
+.editor { border-top: 1px solid var(--border); padding-top: .5rem; display: flex; flex-direction: column; gap: .3333rem; }
+.colors { display: grid; grid-template-columns: repeat(auto-fit, minmax(15.8333rem, 1fr)); gap: 2px .8333rem; }
+.color-row { display: flex; gap: .5rem; align-items: center; }
+.color-row input[type="color"] { width: 2.1667rem; height: 1.6667rem; padding: 0; border: 1px solid var(--border); border-radius: 4px; background: none; }
+.ratio { font-size: .9167rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ratio.weak { color: var(--fg); font-weight: 600; }
+
+/* Messages and setup */
+.message { position: absolute; inset: 3.3333rem 1rem auto 1rem; max-height: calc(100% - 4.3333rem); overflow-y: auto; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--card); z-index: 7; }
+.message h2 { margin: 0 0 .5rem; font-size: 1.0833rem; }
+.message p { margin: .3333rem 0; color: var(--muted); }
+.setup { display: flex; flex-direction: column; gap: .5rem; margin-top: .6667rem; }
+.setup label { display: flex; flex-direction: column; gap: 2px; }
+
+/* Note */
+.empty-note { height: 100%; display: grid; place-content: center; justify-items: center; gap: .5rem; color: var(--muted); text-align: center; }
+.empty-note .ic svg { width: 1.8333rem; height: 1.8333rem; }
+.note header { display: flex; gap: .3333rem; align-items: flex-start; }
+.note h2 { margin: 2px 0 0; font-size: 1.0833rem; flex: 1; }
+.chips { display: flex; flex-wrap: wrap; gap: .3333rem; margin: .5rem 0; }
+.chip { border: 1px solid var(--border); border-radius: 999px; padding: 0 .5rem; font-size: .9167rem; color: var(--muted); display: inline-flex; gap: .3333rem; align-items: center; }
+.chip .ic svg { width: .9167rem; height: .9167rem; }
+.chip.state { color: var(--fg); }
+.links { margin: .5rem 0; display: flex; flex-wrap: wrap; gap: .3333rem; }
+.links a, .body a.wl { color: var(--ring); text-decoration: none; cursor: pointer; }
+.links a:hover, .body a.wl:hover { text-decoration: underline; }
+.body { line-height: 1.45; overflow-wrap: anywhere; }
+.body h3, .body h4, .body h5, .body h6 { margin: 10px 0 4px; font-size: 12px; }
+.body pre { background: var(--bg); padding: .5rem; border-radius: 4px; overflow: auto; font-size: .9167rem; }
+.body code { font-family: var(--orca-font-mono, monospace); font-size: .9167rem; }
+.body blockquote { margin: .3333rem 0; padding-left: .6667rem; border-left: 2px solid var(--border); color: var(--muted); }
+.body ul, .body ol { padding-left: 1.5rem; margin: .3333rem 0; }
+.wl-missing, .ext { text-decoration: underline dotted; }
+/* main.js sets .reduce-motion from the Motion setting and the system's prefers-reduced-motion. */
+:root.reduce-motion * { transition: none !important; animation: none !important; }
+/* Theme art (theme packages): always an <img>, full colour; glyph-mode art sits on a shape chip. */
+.ic img.art { width: 1.1667rem; height: 1.1667rem; display: block; }
+.ic.art-chip { width: 1.25rem; height: 1.25rem; }
+.ic.art-chip.circle { border-radius: 50%; }
+.ic.art-chip.square { border-radius: 3px; }
+.ic.art-chip.diamond { border-radius: 2px; }
+.ic.art-chip.triangle { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.ic.art-chip img.art { width: .9167rem; height: .9167rem; }
+.chip .ic img.art { width: 1rem; height: 1rem; }
+.lg-node .ic img.art { width: 1.25rem; height: 1.25rem; }
+.lg-ring.sparkle { border-style: dotted; }
+.theme-pkgs { margin-top: .6667rem; }
+.theme-pkgs .text-button { display: inline-flex; align-items: center; gap: .3333rem; height: 2rem; padding: 0 .6667rem 0 .3333rem; border: 1px solid var(--border);
+  border-radius: 4px; background: transparent; cursor: pointer; white-space: nowrap; }
+.theme-pkgs .text-button:hover:not([disabled]) { background: var(--accent); }
+.theme-pkgs .text-button:focus-visible { outline: 1px solid var(--ring); outline-offset: 1px; }
+.theme-pkgs .text-button[disabled] { opacity: .5; cursor: progress; }
+.theme-pkgs .icon-slot { display: inline-grid; place-items: center; width: 1.3333rem; height: 1.3333rem; }
+.hidden-file { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; overflow: hidden; }
+.theme-pkg .theme-row { padding-right: 0; }
+.theme-error { color: var(--orca-destructive, #d14343); font-size: .9167rem; margin: 2px .3333rem; }
+.theme-problems { font-size: .9167rem; color: var(--muted); margin: 0 .3333rem .3333rem; }
+.theme-problems ul { margin: 2px 0 0; padding-left: 1.3333rem; }
+
+/* Accessibility. The header wraps instead of clipping its buttons at a narrow width or a high Orca UI zoom. */
+header.bar { flex-wrap: wrap; }
+/* More contrast asked by the system: secondary text and borders move towards the body text. */
+@media (prefers-contrast: more) {
+  :root, html.light { --muted: color-mix(in srgb, var(--fg) 85%, var(--bg)); --border: color-mix(in srgb, var(--fg) 55%, var(--bg)); }
+}
+/* Forced colours (Windows contrast themes): keep colours that carry meaning (stage dots, legend
+   shapes and lines, theme art chips, the graph) and mark checked, selected and active items with
+   the system's Highlight, since forced colours drop their background fills and inset shadows. */
+@media (forced-colors: active) {
+  .swatch, .shape, .lg-line, .lg-ring, .ic.art-chip, .stage { forced-color-adjust: none; }
+  button.icon[aria-checked="true"], button.icon[aria-pressed="true"], button.icon[aria-expanded="true"], .results li[aria-selected="true"], .tree .row.sel {
+    forced-color-adjust: none; background: Highlight; color: HighlightText; }
+  .tree .row.sel .label, .tree .row.sel .count { color: HighlightText; }
+  .split { border: 2px solid CanvasText; }
+  .split:empty { border: 0; }
+  .split-mark { color: CanvasText; }
+  #vault-mode.split-warn button.icon[aria-checked="true"] { outline: 2px dashed CanvasText; outline-offset: 1px; }
+  #vault-mode.split-warn button.icon[aria-checked="true"]::after { forced-color-adjust: none; background: CanvasText; box-shadow: none; }
+}
+/* More contrast: the split line gets a stronger edge. */
+@media (prefers-contrast: more) {
+  .split:not(:empty) { border-top-width: 2px; background: color-mix(in srgb, var(--warn) 24%, var(--bg)); }
+}
+
+/* Tree pane views: Tree | To-do tabs (todo-mode.js) and the to-do list (todo.js). */
+.tabs { display: flex; gap: 2px; padding: .25rem .3333rem 0; border-bottom: 1px solid var(--border); flex: none; }
+.tabs [role="tab"] { background: none; border: 1px solid transparent; border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0;
+  padding: .25rem .75rem; cursor: pointer; color: var(--muted); margin-bottom: -1px; }
+.tabs [role="tab"][aria-selected="true"] { color: var(--fg); background: var(--bg); border-color: var(--border); box-shadow: inset 0 2px var(--ring); }
+.pane-view { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.pane-view[hidden] { display: none; }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; flex: none; }
+.seg button { background: none; border: 0; padding: .25rem .5rem; cursor: pointer; white-space: nowrap; }
+.seg button + button { border-left: 1px solid var(--border); }
+.seg button[aria-checked="true"] { background: var(--accent); box-shadow: inset 0 -2px var(--ring); font-weight: 600; }
+/* Wide enough for its placeholder; at large text it wraps onto its own row instead of clipping. */
+.todo-search { flex: 1 1 10rem; min-width: min(100%, 10rem); }
+.todo-count { white-space: nowrap; }
+.todo { flex: 1; overflow: auto; padding: 0 0 .5rem; }
+.todo-scope { margin: .3333rem .5rem 0; }
+.todo-project { font-size: 1rem; margin: .5rem .5rem .1667rem; }
+.todo-wave { display: flex; gap: .5rem; font-size: .9167rem; font-weight: 600; color: var(--muted); margin: .3333rem .5rem .1667rem; }
+.todo-wave .count { margin-left: auto; font-weight: normal; }
+.todo-list { list-style: none; margin: 0; padding: 0; }
+.todo-row { display: flex; align-items: center; border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); }
+.todo-row:hover, .todo-row.sel { background: var(--accent); }
+.todo-row.sel { box-shadow: inset 2px 0 var(--ring); }
+.todo-open { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .1667rem; text-align: left; background: none; border: 0;
+  padding: .3333rem .5rem; cursor: pointer; }
+.todo-open:focus-visible { outline-offset: -2px; }
+.todo-line { display: flex; gap: .4167rem; min-width: 0; }
+.todo-code { font-weight: 700; white-space: nowrap; }
+.todo-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.todo-meta { display: flex; flex-wrap: wrap; gap: .3333rem .6667rem; align-items: center; color: var(--muted); font-size: .9167rem; }
+.todo-stage, .todo-progress { display: inline-flex; gap: .3333rem; align-items: center; }
+.todo-stage .swatch { border: 1px solid color-mix(in srgb, var(--fg) 35%, transparent); }
+.bar-track { display: inline-block; width: 3rem; height: .4167rem; border-radius: .25rem; background: var(--border); overflow: hidden; }
+.bar-fill { display: block; height: 100%; background: var(--ring); }
+.todo-tag { border: 1px solid var(--border); border-radius: .25rem; padding: 0 .3333rem; text-transform: capitalize; }
+.todo-tag.size { font-weight: 600; }
+.todo-tag.claim { text-transform: none; }
+.todo-tag.claim.expired { border-style: dashed; }
+.meta.claim { display: flex; align-items: center; gap: .3333rem; margin: 0 0 .3333rem; overflow-wrap: anywhere; }
+.meta.claim .ic { flex: none; }
+/* Long-tool lease line (lease-hook.js): same row shape as the claim line. */
+.meta.lease-hook { display: flex; align-items: center; gap: .3333rem; margin: 0 0 .3333rem; }
+.meta.lease-hook .ic { flex: none; }
+.todo-row.done .todo-title { color: var(--muted); }
+.todo-copy, .todo-brief { margin-right: .3333rem; }
+.todo-copy:has(+ .todo-brief) { margin-right: 0; }
+/* The Health checklist (health.js, launch.js) has its own sheet: launch.css. Flagged facts reuse the to-do rows. */
+.health-reason { display: block; overflow-wrap: anywhere; }
+.health .todo-tag { text-transform: none; }
+/* An Orca workspace name that copies itself (orca-links.js): note header and to-do rows. */
+.ws-chip { display: inline-flex; align-items: center; gap: .25rem; min-width: 0; max-width: 16rem; padding: .0833rem .3333rem;
+  border: 1px solid var(--border); border-radius: var(--radius); background: none; color: var(--muted); cursor: copy; white-space: nowrap; }
+.ws-chip .ws-name { overflow: hidden; text-overflow: ellipsis; }
+.ws-chip .ic svg { width: .9167rem; height: .9167rem; display: block; }
+.ws-chip:hover, .ws-chip:focus-visible { background: var(--accent); color: var(--fg); }
+.ws-chip.compact { max-width: 9rem; margin-right: .25rem; font-size: .9167em; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* High contrast (the panel setting): secondary text and marks at full contrast. */
+.todo.hc .todo-meta, .todo.hc .todo-scope, .todo.hc .todo-wave, .todo.hc .todo-row.done .todo-title { color: var(--fg); }
+.todo.hc .todo-tag, .todo.hc .todo-stage .swatch { border-color: var(--fg); }
+.todo.hc .bar-track { background: transparent; border: 1px solid var(--fg); }
+.todo.hc .bar-fill { background: var(--fg); }
+@media (forced-colors: active) {
+  .tabs [role="tab"][aria-selected="true"], .seg button[aria-checked="true"], .todo-row.sel { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+  .todo-row.sel .todo-meta, .todo-row.sel .todo-title { color: HighlightText; }
+  .bar-fill { forced-color-adjust: none; background: CanvasText; }
+}
+/* Live agents the ticks or the filter hide (agent-hint.js): a notice over the top of the graph. */
+.agent-hint { position: absolute; top: .5rem; left: .5rem; right: .5rem; z-index: 3; pointer-events: none; display: flex; justify-content: center; }
+.agent-hint:empty { display: none; }
+.ah-box { pointer-events: auto; max-width: 100%; padding: .3333rem .5rem; background: var(--card); color: var(--fg); border: 1px solid var(--ring);
+  border-left-width: 3px; border-radius: var(--radius); box-shadow: 0 1px 4px color-mix(in srgb, var(--fg) 15%, transparent); line-height: 1.35; }
+.ah-line { display: flex; flex-wrap: wrap; align-items: center; gap: .3333rem .5rem; }
+.ah-line > .ic svg { width: 1.1667rem; height: 1.1667rem; display: block; }
+.ah-text { margin: 0; flex: 1 1 12rem; min-width: 0; }
+.ah-show, .ah-why { padding: .1667rem .5rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); cursor: pointer; }
+.ah-show { border-color: var(--ring); font-weight: 600; }
+.ah-show:hover, .ah-why:hover, .ah-why[aria-expanded="true"] { background: var(--accent); }
+.ah-close { margin-left: auto; }
+.ah-more { margin: .3333rem 0 0; max-width: 40rem; }
+.agent-hint.hc .ah-box, .agent-hint.hc .ah-show, .agent-hint.hc .ah-why { border-color: var(--fg); }
+.tree .label:has(+ .row-note) { flex-shrink: 0; }
+/* Realm global always selected: a pin after the label of each pinned row; its box is disabled. */
+.tree .row-pin { display: inline-grid; place-items: center; color: var(--muted); flex: 0 0 auto; }
+.tree .row-pin svg { width: .9167rem; height: .9167rem; }
+.tree .row-note { color: var(--muted); font-size: .8333rem; overflow: hidden; text-overflow: ellipsis; flex: 0 100 auto; min-width: 2rem; }
+@media (forced-colors: active) { .ah-box, .ah-show, .ah-why { border-color: CanvasText; } }
+
+/* Demo mode (demo.js): the header badge and the "What is TaskMem?" card. */
+.demo { display: inline-flex; gap: .25rem; align-items: center; flex: none; }
+.demo[hidden] { display: none; }
+.demo-badge { padding: .0833rem .5rem; border-radius: 999px; border: 1px solid var(--warn); font-weight: 600; font-size: .9167rem;
+  background: color-mix(in srgb, var(--warn) 18%, var(--bg)); color: var(--fg); white-space: nowrap; }
+.demo-leave, .demo-try { padding: .1667rem .6667rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card);
+  cursor: pointer; white-space: nowrap; }
+.demo-leave:hover, .demo-try:hover { background: var(--accent); }
+.demo-try { border-color: var(--ring); font-weight: 600; }
+.demo-card { margin-top: .6667rem; padding: .6667rem .8333rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); }
+.demo-card h3 { margin: 0 0 .3333rem; font-size: 1rem; }
+.demo-card p { color: var(--fg); line-height: 1.4; }
+.demo-card .row { display: flex; flex-wrap: wrap; gap: .4167rem; align-items: center; margin: .3333rem 0; }
+.demo-link { user-select: all; overflow-wrap: anywhere; font-family: var(--orca-font-mono, monospace); font-size: .9167rem; }
+@media (forced-colors: active) { .demo-badge, .demo-try { border-color: CanvasText; } }

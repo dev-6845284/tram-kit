@@ -1,0 +1,15 @@
+{
+  "inputs": {},
+  "outputs": {
+    "../panel/vendor/graph-libs.js": {
+      "bytes": 900,
+      "inputs": {
+        "src/graph-libs.ts": { "bytesInOutput": 40 },
+        "node_modules/graphlib-x/dist/index.js": { "bytesInOutput": 500 },
+        "node_modules/graphlib-x/node_modules/@scope/inner/index.js": { "bytesInOutput": 60 },
+        "node_modules/lodash/lodash.js": { "bytesInOutput": 300 },
+        "node_modules/types-x/index.d.ts": { "bytesInOutput": 0 }
+      }
+    }
+  }
+}

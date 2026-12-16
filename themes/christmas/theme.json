@@ -1,0 +1,72 @@
+{
+  "format": "tram.theme/1",
+  "id": "christmas",
+  "name": "Christmas",
+  "version": "0.3.0",
+  "author": "TRAM Kit",
+  "description": "Gifts for tasks, baubles for facts, Santa's workshop for projects, Santa and elves for agents.",
+  "colors": {
+    "dark": {
+      "new": "#cfe3f2", "defined": "#f5c542", "progress": "#4ade80", "blocked": "#7dd3fc", "done": "#f43f5e",
+      "memory": "#fb7185", "summary": "#fcd34d", "agent": "#ef4444"
+    },
+    "light": {
+      "new": "#4b6a86", "defined": "#a16207", "progress": "#15803d", "blocked": "#0369a1", "done": "#be123c",
+      "memory": "#b91c1c", "summary": "#92400e", "agent": "#b91c1c"
+    }
+  },
+  "art": {
+    "mode": "full",
+    "nodes": {
+      "realm": { "file": "realm.svg", "states": { "archived": { "file": "realm-archived.svg" } } },
+      "core": { "file": "core.svg", "states": { "archived": { "file": "core-archived.svg" } } },
+      "trunk": { "file": "trunk.svg", "states": { "archived": { "file": "trunk-archived.svg" } } },
+      "branch": { "file": "branch.svg", "states": { "archived": { "file": "branch-archived.svg" } } },
+      "fact": { "file": "fact.svg", "states": { "canceled": { "file": "fact-cracked.svg" }, "archived": { "file": "fact-dusty.svg" } } },
+      "summary": { "file": "summary.svg" },
+      "tsummary": { "file": "tsummary.svg" },
+      "project": { "file": "project.svg", "states": { "archived": { "file": "project-archived.svg" } } },
+      "wave": { "file": "wave.svg" },
+      "task": {
+        "file": "task-new.svg",
+        "states": {
+          "defined": { "file": "task-defined.svg" }, "progress": { "file": "task-progress.svg" },
+          "blocked": { "file": "task-blocked.svg" }, "done": { "file": "task-done.svg" },
+          "canceled": { "file": "coal.svg" }, "archived": { "file": "task-archived.svg" }
+        }
+      },
+      "subtask": {
+        "file": "subtask-new.svg",
+        "states": {
+          "defined": { "file": "subtask-defined.svg" }, "progress": { "file": "subtask-progress.svg" },
+          "blocked": { "file": "subtask-blocked.svg" }, "done": { "file": "subtask-done.svg" },
+          "canceled": { "file": "subtask-coal.svg" }, "archived": { "file": "subtask-archived.svg" }
+        }
+      },
+      "session": {
+        "file": "santa-asleep.svg",
+        "states": {
+          "progress": { "file": "santa-gift.svg" }, "blocked": { "file": "santa-watch.svg" },
+          "done": { "file": "santa-hat.svg" }, "archived": { "file": "santa-hat.svg" }
+        }
+      },
+      "sub": {
+        "file": "elf-cocoa.svg",
+        "states": {
+          "progress": { "file": "elf-hammer.svg" }, "blocked": { "file": "elf-hand.svg" },
+          "done": { "file": "elf-hat.svg" }, "archived": { "file": "elf-hat.svg" }
+        }
+      }
+    }
+  },
+  "edges": {
+    "tree": { "color": "@defined", "width": 1.6, "dash": 5, "gap": 2, "gapColor": "@summary" },
+    "work": { "color": "@agent", "width": 2.2, "dash": 4, "gap": 4, "gapColor": "#ffffff" },
+    "dependencies": { "color": "@agent", "width": 1.6, "dash": 6, "gap": 3 },
+    "supersedes": { "color": "@blocked", "width": 2, "dash": 2, "gap": 3 },
+    "agent": { "color": "#a86f3d", "width": 1.8 },
+    "link": { "color": "@summary", "width": 1.6, "dash": 2, "gap": 4 }
+  },
+  "marks": { "working": { "style": "sparkle", "color": "@defined" }, "snow": { "color": "@new", "density": 0.5 } },
+  "nodeSize": 1.3
+}

@@ -1,0 +1,20 @@
+{
+  "format": "tram.theme/1",
+  "id": "tiny",
+  "name": "Tiny test theme",
+  "version": "1.0.0",
+  "author": "TRAM Kit tests",
+  "colors": { "dark": { "done": "#f43f5e" }, "light": { "done": "#be123c" } },
+  "art": {
+    "mode": "full",
+    "nodes": {
+      "task": { "file": "task.svg", "states": { "done": { "file": "task-done.svg" } } },
+      "session": { "file": "agent.svg" },
+      "fact": { "svg": "<svg viewBox='0 0 24 24'><circle cx='12' cy='13' r='9' fill='@state' stroke='@ink' stroke-width='2'/><rect x='10' y='2' width='4' height='3' fill='@ink'/></svg>" }
+    }
+  },
+  "edges": { "work": { "color": "@agent", "width": 2, "dash": 4, "gap": 3, "gapColor": "#ffffff" } },
+  "marks": { "working": { "style": "sparkle" } },
+  "label": { "color": "@ink" },
+  "nodeSize": 1.2
+}

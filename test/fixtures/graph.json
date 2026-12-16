@@ -1,0 +1,6905 @@
+{
+ "contract": "tram.graph/1.2",
+ "producer": {
+  "taskmem": "0.0.0",
+  "contract": "taskmem.contract/1.1",
+  "vault_version": 1,
+  "host": "host-a"
+ },
+ "generated": "2026-12-11T10:00:00Z",
+ "scope": {
+  "realms": null,
+  "archived": false
+ },
+ "realms": [
+  "alpha",
+  "beta",
+  "global"
+ ],
+ "nodes": [
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 0,
+   "order": 0,
+   "key": "realm-alpha-aa1pe8",
+   "kind": "realm",
+   "state": "active",
+   "realm": "alpha",
+   "title": "Realm alpha",
+   "path": "TaskMem/alpha/realm-alpha.md",
+   "tree_parent": null
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 1,
+   "order": 0,
+   "key": "core-memory-alpha-terjib",
+   "kind": "core",
+   "state": "active",
+   "realm": "alpha",
+   "title": "Memory alpha",
+   "path": "TaskMem/alpha/Memory/core.md",
+   "tree_parent": "realm-alpha-aa1pe8"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-alpha-0-985n7q",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ember pilot",
+   "path": "TaskMem/alpha/Memory/trunk-0.md",
+   "tree_parent": "core-memory-alpha-terjib"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-0-0-h1fvds",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "lumen summit",
+   "path": "TaskMem/alpha/Memory/branch-0-0.md",
+   "tree_parent": "trunk-alpha-0-985n7q"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-0-lsu5gl",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "canvas thread ember quartz pilot",
+   "path": "TaskMem/alpha/Memory/fact-0-0-0.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-1-ev4056",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "delta thread stone signal delta",
+   "path": "TaskMem/alpha/Memory/fact-0-0-1.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-2-t5s8it",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "delta quartz lumen thread lumen",
+   "path": "TaskMem/alpha/Memory/fact-0-0-2.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-3-9dud5g",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "delta vector pilot beacon river",
+   "path": "TaskMem/alpha/Memory/fact-0-0-3.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "project",
+   "health": [
+    {
+     "code": "dead_link",
+     "severity": "warning",
+     "target": "Old plan",
+     "detail": "links to Old plan, which is no note in the vault"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-4-dfhr1c",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "cedar delta river quartz lumen",
+   "path": "TaskMem/alpha/Memory/fact-0-0-4.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-5-59go5n",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "meadow harbor quartz meadow lumen",
+   "path": "TaskMem/alpha/Memory/fact-0-0-5.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-6-t080li",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "orbit beacon canvas canvas signal",
+   "path": "TaskMem/alpha/Memory/fact-0-0-6.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-0-7-cm7p8g",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "pilot harbor vector quartz lumen",
+   "path": "TaskMem/alpha/Memory/fact-0-0-7.md",
+   "tree_parent": "branch-alpha-0-0-h1fvds",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-0-1-3hnldt",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "thread river",
+   "path": "TaskMem/alpha/Memory/branch-0-1.md",
+   "tree_parent": "trunk-alpha-0-985n7q"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-1-0-2fo390",
+   "kind": "fact",
+   "state": "archived",
+   "realm": "alpha",
+   "title": "prism ember canvas stone orbit",
+   "path": "TaskMem/alpha/Memory/fact-0-1-0.md",
+   "tree_parent": "branch-alpha-0-1-3hnldt",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-1-1-s9pe1b",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "beacon beacon delta summit harbor",
+   "path": "TaskMem/alpha/Memory/fact-0-1-1.md",
+   "tree_parent": "branch-alpha-0-1-3hnldt",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-1-2-a1jsjb",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "alpha",
+   "title": "canvas ember pilot orbit ledger",
+   "path": "TaskMem/alpha/Memory/fact-0-1-2.md",
+   "tree_parent": "branch-alpha-0-1-3hnldt",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-1-3-sjnlmd",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "stone orbit alpha delta canvas",
+   "path": "TaskMem/alpha/Memory/fact-0-1-3.md",
+   "tree_parent": "branch-alpha-0-1-3hnldt",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-0-2-60koqm",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "prism vector",
+   "path": "TaskMem/alpha/Memory/branch-0-2.md",
+   "tree_parent": "trunk-alpha-0-985n7q"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-2-0-743ubg",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ember vector river summit pilot",
+   "path": "TaskMem/alpha/Memory/fact-0-2-0.md",
+   "tree_parent": "branch-alpha-0-2-60koqm",
+   "type": "reference",
+   "health": [
+    {
+     "code": "missing_path",
+     "severity": "warning",
+     "target": "/home/demo/alpha/notes.txt",
+     "detail": "path /home/demo/alpha/notes.txt does not exist on this machine"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-2-1-3gugja",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "alpha",
+   "title": "delta stone ledger beacon alpha",
+   "path": "TaskMem/alpha/Memory/fact-0-2-1.md",
+   "tree_parent": "branch-alpha-0-2-60koqm",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-2-2-of7nsh",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "meadow ember pilot beacon quartz",
+   "path": "TaskMem/alpha/Memory/fact-0-2-2.md",
+   "tree_parent": "branch-alpha-0-2-60koqm",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-2-3-hs5v9m",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "quartz canvas pilot lumen pilot",
+   "path": "TaskMem/alpha/Memory/fact-0-2-3.md",
+   "tree_parent": "branch-alpha-0-2-60koqm",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-0-2-4-vh48l3",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "prism canvas beacon delta cedar",
+   "path": "TaskMem/alpha/Memory/fact-0-2-4.md",
+   "tree_parent": "branch-alpha-0-2-60koqm",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-alpha-1-hqo056",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "alpha",
+   "title": "summit delta",
+   "path": "TaskMem/alpha/Memory/trunk-1.md",
+   "tree_parent": "core-memory-alpha-terjib"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-1-0-fdkha7",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "cedar meadow",
+   "path": "TaskMem/alpha/Memory/branch-1-0.md",
+   "tree_parent": "trunk-alpha-1-hqo056"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-0-0-gm7nt5",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "vector signal summit quartz summit",
+   "path": "TaskMem/alpha/Memory/fact-1-0-0.md",
+   "tree_parent": "branch-alpha-1-0-fdkha7",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-0-1-6fjt82",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "pilot harbor ember ledger meadow",
+   "path": "TaskMem/alpha/Memory/fact-1-0-1.md",
+   "tree_parent": "branch-alpha-1-0-fdkha7",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-0-2-t9db8m",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "delta ledger prism alpha summit",
+   "path": "TaskMem/alpha/Memory/fact-1-0-2.md",
+   "tree_parent": "branch-alpha-1-0-fdkha7",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-0-3-15suit",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "stone river stone river alpha",
+   "path": "TaskMem/alpha/Memory/fact-1-0-3.md",
+   "tree_parent": "branch-alpha-1-0-fdkha7",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "superseded_ref",
+     "severity": "warning",
+     "target": "fact-alpha-0-0-0-lsu5gl",
+     "detail": "cites fact-alpha-0-0-0-lsu5gl, which is superseded"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-0-4-48rarb",
+   "kind": "fact",
+   "state": "archived",
+   "realm": "alpha",
+   "title": "ember ledger ember orbit prism",
+   "path": "TaskMem/alpha/Memory/fact-1-0-4.md",
+   "tree_parent": "branch-alpha-1-0-fdkha7",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-0-5-cmd27a",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "meadow river ember thread prism",
+   "path": "TaskMem/alpha/Memory/fact-1-0-5.md",
+   "tree_parent": "branch-alpha-1-0-fdkha7",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-0-6-3t3276",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ember canvas cedar river harbor",
+   "path": "TaskMem/alpha/Memory/fact-1-0-6.md",
+   "tree_parent": "branch-alpha-1-0-fdkha7",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-1-1-vplc6p",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "river meadow",
+   "path": "TaskMem/alpha/Memory/branch-1-1.md",
+   "tree_parent": "trunk-alpha-1-hqo056"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-1-0-a69jsd",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "alpha",
+   "title": "meadow river ember delta summit",
+   "path": "TaskMem/alpha/Memory/fact-1-1-0.md",
+   "tree_parent": "branch-alpha-1-1-vplc6p",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-1-1-pk5msb",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ledger vector lumen meadow orbit",
+   "path": "TaskMem/alpha/Memory/fact-1-1-1.md",
+   "tree_parent": "branch-alpha-1-1-vplc6p",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-1-2-l92ids",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "canvas pilot beacon thread prism",
+   "path": "TaskMem/alpha/Memory/fact-1-1-2.md",
+   "tree_parent": "branch-alpha-1-1-vplc6p",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-1-3-v6fp79",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "quartz river lumen beacon pilot",
+   "path": "TaskMem/alpha/Memory/fact-1-1-3.md",
+   "tree_parent": "branch-alpha-1-1-vplc6p",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-1-4-6k19dh",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ember summit stone delta thread",
+   "path": "TaskMem/alpha/Memory/fact-1-1-4.md",
+   "tree_parent": "branch-alpha-1-1-vplc6p",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-1-5-e5kua5",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "beacon vector beacon harbor ledger",
+   "path": "TaskMem/alpha/Memory/fact-1-1-5.md",
+   "tree_parent": "branch-alpha-1-1-vplc6p",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-alpha-1-1-ir63u3",
+   "kind": "summary",
+   "state": "active",
+   "realm": "alpha",
+   "title": "Summary ember beacon",
+   "path": "TaskMem/alpha/Summaries/sum-1-1.md",
+   "tree_parent": "branch-alpha-1-1-vplc6p"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-1-2-q9p6rj",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "lumen ledger",
+   "path": "TaskMem/alpha/Memory/branch-1-2.md",
+   "tree_parent": "trunk-alpha-1-hqo056"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-0-9r1hqs",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "alpha",
+   "title": "delta alpha stone quartz alpha",
+   "path": "TaskMem/alpha/Memory/fact-1-2-0.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-1-ua1upc",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ledger cedar stone canvas alpha",
+   "path": "TaskMem/alpha/Memory/fact-1-2-1.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-2-434aa5",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "lumen pilot prism signal vector",
+   "path": "TaskMem/alpha/Memory/fact-1-2-2.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-3-j3sldc",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "stone alpha canvas ember vector",
+   "path": "TaskMem/alpha/Memory/fact-1-2-3.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-4-k4j2g9",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "thread ember delta river ledger",
+   "path": "TaskMem/alpha/Memory/fact-1-2-4.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-5-pnvekl",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "stone delta signal thread meadow",
+   "path": "TaskMem/alpha/Memory/fact-1-2-5.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-6-t1jm6r",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "beacon cedar pilot cedar stone",
+   "path": "TaskMem/alpha/Memory/fact-1-2-6.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-1-2-7-2epdka",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "alpha",
+   "title": "harbor delta beacon prism harbor",
+   "path": "TaskMem/alpha/Memory/fact-1-2-7.md",
+   "tree_parent": "branch-alpha-1-2-q9p6rj",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-alpha-2-4gus5a",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "alpha",
+   "title": "lumen orbit",
+   "path": "TaskMem/alpha/Memory/trunk-2.md",
+   "tree_parent": "core-memory-alpha-terjib"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-2-0-7868ql",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "river alpha",
+   "path": "TaskMem/alpha/Memory/branch-2-0.md",
+   "tree_parent": "trunk-alpha-2-4gus5a"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-0-0-ev5ndi",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "thread pilot signal pilot quartz",
+   "path": "TaskMem/alpha/Memory/fact-2-0-0.md",
+   "tree_parent": "branch-alpha-2-0-7868ql",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "duplicate",
+     "severity": "warning",
+     "target": "fact-alpha-2-0-1-up3hl9",
+     "detail": "same title as fact-alpha-2-0-1-up3hl9"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-0-1-up3hl9",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "pilot canvas thread cedar river",
+   "path": "TaskMem/alpha/Memory/fact-2-0-1.md",
+   "tree_parent": "branch-alpha-2-0-7868ql",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-0-2-hdrs1f",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "quartz orbit stone river river",
+   "path": "TaskMem/alpha/Memory/fact-2-0-2.md",
+   "tree_parent": "branch-alpha-2-0-7868ql",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-0-3-kf8s44",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "stone river alpha thread beacon",
+   "path": "TaskMem/alpha/Memory/fact-2-0-3.md",
+   "tree_parent": "branch-alpha-2-0-7868ql",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-0-4-crveah",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "delta summit alpha prism ember",
+   "path": "TaskMem/alpha/Memory/fact-2-0-4.md",
+   "tree_parent": "branch-alpha-2-0-7868ql",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-0-5-5grcmj",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "alpha",
+   "title": "summit summit ember beacon thread",
+   "path": "TaskMem/alpha/Memory/fact-2-0-5.md",
+   "tree_parent": "branch-alpha-2-0-7868ql",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-alpha-2-0-s6lut3",
+   "kind": "summary",
+   "state": "active",
+   "realm": "alpha",
+   "title": "Summary beacon ledger",
+   "path": "TaskMem/alpha/Summaries/sum-2-0.md",
+   "tree_parent": "branch-alpha-2-0-7868ql"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-2-1-fue0o8",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "beacon thread",
+   "path": "TaskMem/alpha/Memory/branch-2-1.md",
+   "tree_parent": "trunk-alpha-2-4gus5a"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-1-0-v1kesp",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ledger harbor pilot lumen beacon",
+   "path": "TaskMem/alpha/Memory/fact-2-1-0.md",
+   "tree_parent": "branch-alpha-2-1-fue0o8",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-1-1-q3ij6h",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "orbit summit thread alpha ember",
+   "path": "TaskMem/alpha/Memory/fact-2-1-1.md",
+   "tree_parent": "branch-alpha-2-1-fue0o8",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-1-2-pvccav",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "canvas beacon beacon thread ember",
+   "path": "TaskMem/alpha/Memory/fact-2-1-2.md",
+   "tree_parent": "branch-alpha-2-1-fue0o8",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "dead_link",
+     "severity": "warning",
+     "target": "Old plan",
+     "detail": "links to Old plan, which is no note in the vault"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-1-3-h745hs",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "summit signal quartz orbit ember",
+   "path": "TaskMem/alpha/Memory/fact-2-1-3.md",
+   "tree_parent": "branch-alpha-2-1-fue0o8",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-1-4-84lrfi",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "canvas vector delta vector lumen",
+   "path": "TaskMem/alpha/Memory/fact-2-1-4.md",
+   "tree_parent": "branch-alpha-2-1-fue0o8",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-1-5-i8p60q",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "cedar ember stone lumen canvas",
+   "path": "TaskMem/alpha/Memory/fact-2-1-5.md",
+   "tree_parent": "branch-alpha-2-1-fue0o8",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-1-6-b3kur7",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "quartz stone cedar river orbit",
+   "path": "TaskMem/alpha/Memory/fact-2-1-6.md",
+   "tree_parent": "branch-alpha-2-1-fue0o8",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-alpha-2-2-ct9eop",
+   "kind": "branch",
+   "state": "active",
+   "realm": "alpha",
+   "title": "orbit river",
+   "path": "TaskMem/alpha/Memory/branch-2-2.md",
+   "tree_parent": "trunk-alpha-2-4gus5a"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-2-0-9mliag",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "stone ember meadow cedar canvas",
+   "path": "TaskMem/alpha/Memory/fact-2-2-0.md",
+   "tree_parent": "branch-alpha-2-2-ct9eop",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-2-1-fo56lp",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "beacon ledger stone canvas pilot",
+   "path": "TaskMem/alpha/Memory/fact-2-2-1.md",
+   "tree_parent": "branch-alpha-2-2-ct9eop",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-2-2-99i4nj",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "prism alpha stone lumen beacon",
+   "path": "TaskMem/alpha/Memory/fact-2-2-2.md",
+   "tree_parent": "branch-alpha-2-2-ct9eop",
+   "type": "reference",
+   "health": [
+    {
+     "code": "missing_path",
+     "severity": "warning",
+     "target": "/home/demo/alpha/notes.txt",
+     "detail": "path /home/demo/alpha/notes.txt does not exist on this machine"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-2-3-7kum3e",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "signal summit cedar thread ledger",
+   "path": "TaskMem/alpha/Memory/fact-2-2-3.md",
+   "tree_parent": "branch-alpha-2-2-ct9eop",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-2-4-at1f3t",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "pilot signal canvas ledger ledger",
+   "path": "TaskMem/alpha/Memory/fact-2-2-4.md",
+   "tree_parent": "branch-alpha-2-2-ct9eop",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-alpha-2-2-5-r1tuac",
+   "kind": "fact",
+   "state": "active",
+   "realm": "alpha",
+   "title": "ledger vector ember canvas vector",
+   "path": "TaskMem/alpha/Memory/fact-2-2-5.md",
+   "tree_parent": "branch-alpha-2-2-ct9eop",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 1,
+   "order": 0,
+   "key": "pm:projalphaksfl9c",
+   "kind": "project",
+   "state": "active",
+   "realm": "alpha",
+   "title": "Project alpha",
+   "path": "Projects/Project alpha/Project alpha.md",
+   "tree_parent": "realm-alpha-aa1pe8"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 2,
+   "order": 0,
+   "key": "pm:wavealpha0v7ok91",
+   "kind": "wave",
+   "state": "archived",
+   "realm": "alpha",
+   "title": "W00 lumen pilot",
+   "path": "Projects/Project alpha/W00/W00.md",
+   "tree_parent": "pm:projalphaksfl9c"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "pm:taskalpha00i8m5vt",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "CANVAS CEDAR - ember meadow meadow alpha",
+   "path": "Projects/Project alpha/W00/_tasks/task-0-0.md",
+   "tree_parent": "pm:wavealpha0v7ok91",
+   "progress": 100,
+   "size": "L",
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subalpha0002n4jmn",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "B1 canvas meadow lumen",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-0-0.md",
+   "tree_parent": "pm:taskalpha00i8m5vt",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 1,
+   "key": "pm:taskalpha01bqa9oh",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "MEADOW CANVAS - signal signal meadow canvas",
+   "path": "Projects/Project alpha/W00/_tasks/task-0-1.md",
+   "tree_parent": "pm:wavealpha0v7ok91",
+   "progress": 100,
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subalpha010epgenl",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "R prism canvas meadow",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-1-0.md",
+   "tree_parent": "pm:taskalpha01bqa9oh",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:subalpha0111lu0ba",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "B1 alpha thread stone",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-1-1.md",
+   "tree_parent": "pm:taskalpha01bqa9oh",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 2,
+   "key": "pm:taskalpha0272p5nq",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "HARBOR STONE - summit lumen canvas summit",
+   "path": "Projects/Project alpha/W00/_tasks/task-0-2.md",
+   "tree_parent": "pm:wavealpha0v7ok91",
+   "progress": 100,
+   "size": "L",
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subalpha020oiprp9",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "R river cedar alpha",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-2-0.md",
+   "tree_parent": "pm:taskalpha0272p5nq",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:subalpha021f839f5",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "B1 signal thread pilot",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-2-1.md",
+   "tree_parent": "pm:taskalpha0272p5nq",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 2,
+   "key": "pm:subalpha022a9s26e",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "P canvas pilot river",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-2-2.md",
+   "tree_parent": "pm:taskalpha0272p5nq",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 3,
+   "key": "pm:taskalpha03ljvi0l",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "CANVAS CEDAR - delta prism canvas pilot",
+   "path": "Projects/Project alpha/W00/_tasks/task-0-3.md",
+   "tree_parent": "pm:wavealpha0v7ok91",
+   "progress": 100,
+   "size": "L",
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 4,
+   "key": "pm:taskalpha04df6ljr",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "ORBIT PRISM - meadow vector ledger stone",
+   "path": "Projects/Project alpha/W00/_tasks/task-0-4.md",
+   "tree_parent": "pm:wavealpha0v7ok91",
+   "progress": 100,
+   "size": "S",
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subalpha040aofcgk",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "R signal stone orbit",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-4-0.md",
+   "tree_parent": "pm:taskalpha04df6ljr",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:subalpha041addvdt",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "B2 thread meadow ember",
+   "path": "Projects/Project alpha/W00/_tasks/sub-0-4-1.md",
+   "tree_parent": "pm:taskalpha04df6ljr",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 3,
+   "order": 0,
+   "key": "pm:wavealpha1451nlj",
+   "kind": "wave",
+   "state": "archived",
+   "realm": "alpha",
+   "title": "W01 thread alpha",
+   "path": "Projects/Project alpha/W01/W01.md",
+   "tree_parent": "pm:wavealpha0v7ok91"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:taskalpha10n18lbc",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "BEACON LEDGER - ledger thread harbor ledger",
+   "path": "Projects/Project alpha/W01/_tasks/task-1-0.md",
+   "tree_parent": "pm:wavealpha1451nlj",
+   "progress": 100,
+   "size": "S",
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:taskalpha11gg9oii",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "STONE EMBER - quartz ledger ember ember",
+   "path": "Projects/Project alpha/W01/_tasks/task-1-1.md",
+   "tree_parent": "pm:wavealpha1451nlj",
+   "progress": 100,
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subalpha110lp3p4t",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "R cedar harbor signal",
+   "path": "Projects/Project alpha/W01/_tasks/sub-1-1-0.md",
+   "tree_parent": "pm:taskalpha11gg9oii",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 2,
+   "key": "pm:taskalpha12hk3me8",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "BEACON BEACON - meadow quartz prism pilot",
+   "path": "Projects/Project alpha/W01/_tasks/task-1-2.md",
+   "tree_parent": "pm:wavealpha1451nlj",
+   "progress": 100,
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 3,
+   "key": "pm:taskalpha13mqhie4",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "VECTOR CANVAS - beacon cedar orbit meadow",
+   "path": "Projects/Project alpha/W01/_tasks/task-1-3.md",
+   "tree_parent": "pm:wavealpha1451nlj",
+   "progress": 100,
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subalpha130m4fs96",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "V alpha harbor summit",
+   "path": "Projects/Project alpha/W01/_tasks/sub-1-3-0.md",
+   "tree_parent": "pm:taskalpha13mqhie4",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:subalpha13112gin3",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "B2 delta alpha prism",
+   "path": "Projects/Project alpha/W01/_tasks/sub-1-3-1.md",
+   "tree_parent": "pm:taskalpha13mqhie4",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 4,
+   "key": "pm:taskalpha14t99eua",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "DELTA RIVER - summit quartz ledger river",
+   "path": "Projects/Project alpha/W01/_tasks/task-1-4.md",
+   "tree_parent": "pm:wavealpha1451nlj",
+   "progress": 100,
+   "size": "S",
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subalpha140bqdv87",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "B1 quartz alpha quartz",
+   "path": "Projects/Project alpha/W01/_tasks/sub-1-4-0.md",
+   "tree_parent": "pm:taskalpha14t99eua",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 5,
+   "key": "pm:taskalpha151lglcb",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "MEADOW VECTOR - canvas stone stone meadow",
+   "path": "Projects/Project alpha/W01/_tasks/task-1-5.md",
+   "tree_parent": "pm:wavealpha1451nlj",
+   "progress": 100,
+   "size": "S",
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subalpha1505ucke7",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "R beacon vector cedar",
+   "path": "Projects/Project alpha/W01/_tasks/sub-1-5-0.md",
+   "tree_parent": "pm:taskalpha151lglcb",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:wavealpha2dutcav",
+   "kind": "wave",
+   "state": "active",
+   "realm": "alpha",
+   "title": "W02 lumen quartz",
+   "path": "Projects/Project alpha/W02/W02.md",
+   "tree_parent": "pm:wavealpha1451nlj"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:taskalpha207138n4",
+   "kind": "task",
+   "state": "todo",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "CANVAS LEDGER - alpha delta river stone",
+   "path": "Projects/Project alpha/W02/_tasks/task-2-0.md",
+   "tree_parent": "pm:wavealpha2dutcav",
+   "progress": 30,
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "pm:subalpha200lo04ea",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "R river ember cedar",
+   "path": "Projects/Project alpha/W02/_tasks/sub-2-0-0.md",
+   "tree_parent": "pm:taskalpha207138n4",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:taskalpha214tqjup",
+   "kind": "task",
+   "state": "todo",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "SIGNAL PRISM - cedar signal canvas stone",
+   "path": "Projects/Project alpha/W02/_tasks/task-2-1.md",
+   "tree_parent": "pm:wavealpha2dutcav",
+   "progress": 30,
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "pm:subalpha210n46b1q",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "V stone quartz meadow",
+   "path": "Projects/Project alpha/W02/_tasks/sub-2-1-0.md",
+   "tree_parent": "pm:taskalpha214tqjup",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 2,
+   "key": "pm:taskalpha22khpsil",
+   "kind": "task",
+   "state": "todo",
+   "realm": "alpha",
+   "role": "branch",
+   "title": "LEDGER THREAD - beacon signal alpha lumen",
+   "path": "Projects/Project alpha/W02/_tasks/task-2-2.md",
+   "tree_parent": "pm:wavealpha2dutcav",
+   "progress": 30,
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "pm:subalpha220niebek",
+   "kind": "task",
+   "state": "done",
+   "realm": "alpha",
+   "role": "leaf",
+   "title": "B2 summit quartz signal",
+   "path": "Projects/Project alpha/W02/_tasks/sub-2-2-0.md",
+   "tree_parent": "pm:taskalpha22khpsil",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "ses-claude-alpha-0-getkog",
+   "kind": "session",
+   "state": "live",
+   "realm": "alpha",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "claude session 0",
+   "path": "TaskMem/alpha/Sessions/ses-0.md",
+   "tree_parent": "pm:taskalpha214tqjup",
+   "host": "host-a",
+   "heartbeat": "2026-12-11T10:00:00Z",
+   "session_id": "sess-alpha-0"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 7,
+   "order": 0,
+   "key": "sub-claude-alpha-0-fm5s97",
+   "kind": "sub",
+   "state": "live",
+   "realm": "alpha",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "sub-agent 0",
+   "path": "TaskMem/alpha/Sessions/sub-0.md",
+   "tree_parent": "ses-claude-alpha-0-getkog",
+   "host": "host-a",
+   "session_id": "sess-alpha-0",
+   "agent_type": "general-purpose"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "ses-claude-alpha-1-cccq2t",
+   "kind": "session",
+   "state": "live",
+   "realm": "alpha",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "claude session 1",
+   "path": "TaskMem/alpha/Sessions/ses-1.md",
+   "tree_parent": "pm:taskalpha22khpsil",
+   "host": "host-b",
+   "heartbeat": "2026-12-11T10:00:00Z",
+   "session_id": "sess-alpha-1"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 7,
+   "order": 0,
+   "key": "sub-claude-alpha-1-4urnpj",
+   "kind": "sub",
+   "state": "live",
+   "realm": "alpha",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "sub-agent 1",
+   "path": "TaskMem/alpha/Sessions/sub-1.md",
+   "tree_parent": "ses-claude-alpha-1-cccq2t",
+   "host": "host-b",
+   "session_id": "sess-alpha-1",
+   "agent_type": "general-purpose"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 1,
+   "order": 0,
+   "key": "ses-claude-alpha-idle-fthcpg",
+   "kind": "session",
+   "state": "live",
+   "realm": "alpha",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "claude session idle",
+   "path": "TaskMem/alpha/Sessions/ses-idle.md",
+   "tree_parent": "realm-alpha-aa1pe8",
+   "heartbeat": "2026-12-11T10:00:00Z",
+   "session_id": "sess-alpha-idle",
+   "host": "host-b"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 0,
+   "order": 0,
+   "key": "realm-beta-5to955",
+   "kind": "realm",
+   "state": "active",
+   "realm": "beta",
+   "title": "Realm beta",
+   "path": "TaskMem/beta/realm-beta.md",
+   "tree_parent": null
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 1,
+   "order": 0,
+   "key": "core-memory-beta-gujssb",
+   "kind": "core",
+   "state": "active",
+   "realm": "beta",
+   "title": "Memory beta",
+   "path": "TaskMem/beta/Memory/core.md",
+   "tree_parent": "realm-beta-5to955"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-beta-0-378n75",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "beta",
+   "title": "alpha summit",
+   "path": "TaskMem/beta/Memory/trunk-0.md",
+   "tree_parent": "core-memory-beta-gujssb"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-0-0-hvnua9",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "thread beacon",
+   "path": "TaskMem/beta/Memory/branch-0-0.md",
+   "tree_parent": "trunk-beta-0-378n75"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-0-0-qmau2e",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "quartz delta quartz quartz alpha",
+   "path": "TaskMem/beta/Memory/fact-0-0-0.md",
+   "tree_parent": "branch-beta-0-0-hvnua9",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-0-1-if8rco",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "ledger ember alpha alpha ledger",
+   "path": "TaskMem/beta/Memory/fact-0-0-1.md",
+   "tree_parent": "branch-beta-0-0-hvnua9",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-0-2-nibro5",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "vector canvas river quartz orbit",
+   "path": "TaskMem/beta/Memory/fact-0-0-2.md",
+   "tree_parent": "branch-beta-0-0-hvnua9",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-0-3-kgu87k",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "signal pilot lumen beacon alpha",
+   "path": "TaskMem/beta/Memory/fact-0-0-3.md",
+   "tree_parent": "branch-beta-0-0-hvnua9",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-0-4-6fobs3",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "alpha ember alpha meadow ledger",
+   "path": "TaskMem/beta/Memory/fact-0-0-4.md",
+   "tree_parent": "branch-beta-0-0-hvnua9",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "superseded_ref",
+     "severity": "warning",
+     "target": "fact-alpha-0-0-0-lsu5gl",
+     "detail": "cites fact-alpha-0-0-0-lsu5gl, which is superseded"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-0-5-15sbr4",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "thread beacon meadow lumen ember",
+   "path": "TaskMem/beta/Memory/fact-0-0-5.md",
+   "tree_parent": "branch-beta-0-0-hvnua9",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-beta-0-0-l5m8ii",
+   "kind": "summary",
+   "state": "active",
+   "realm": "beta",
+   "title": "Summary river vector",
+   "path": "TaskMem/beta/Summaries/sum-0-0.md",
+   "tree_parent": "branch-beta-0-0-hvnua9"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-0-1-tkk9p9",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "alpha delta",
+   "path": "TaskMem/beta/Memory/branch-0-1.md",
+   "tree_parent": "trunk-beta-0-378n75"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-0-12sue4",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "beacon canvas harbor canvas quartz",
+   "path": "TaskMem/beta/Memory/fact-0-1-0.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-1-q8bk66",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "prism beacon river harbor signal",
+   "path": "TaskMem/beta/Memory/fact-0-1-1.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-2-7n6hp8",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "quartz canvas thread quartz stone",
+   "path": "TaskMem/beta/Memory/fact-0-1-2.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-3-tb5hek",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "pilot ledger thread river canvas",
+   "path": "TaskMem/beta/Memory/fact-0-1-3.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-4-ooketl",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "ledger prism alpha stone beacon",
+   "path": "TaskMem/beta/Memory/fact-0-1-4.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-5-g16sem",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "meadow pilot canvas harbor river",
+   "path": "TaskMem/beta/Memory/fact-0-1-5.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-6-q8bhan",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "delta beacon pilot lumen ledger",
+   "path": "TaskMem/beta/Memory/fact-0-1-6.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-1-7-kfjo2m",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "pilot vector cedar beacon pilot",
+   "path": "TaskMem/beta/Memory/fact-0-1-7.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9",
+   "type": "project",
+   "health": [
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-beta-0-1-r8dl2u",
+   "kind": "summary",
+   "state": "active",
+   "realm": "beta",
+   "title": "Summary ember quartz",
+   "path": "TaskMem/beta/Summaries/sum-0-1.md",
+   "tree_parent": "branch-beta-0-1-tkk9p9"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-0-2-rrknu6",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "pilot pilot",
+   "path": "TaskMem/beta/Memory/branch-0-2.md",
+   "tree_parent": "trunk-beta-0-378n75"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-2-0-pslc3c",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "alpha pilot meadow cedar alpha",
+   "path": "TaskMem/beta/Memory/fact-0-2-0.md",
+   "tree_parent": "branch-beta-0-2-rrknu6",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-2-1-j2555n",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "canvas alpha meadow ember prism",
+   "path": "TaskMem/beta/Memory/fact-0-2-1.md",
+   "tree_parent": "branch-beta-0-2-rrknu6",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-2-2-8ved4b",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "delta cedar ember thread meadow",
+   "path": "TaskMem/beta/Memory/fact-0-2-2.md",
+   "tree_parent": "branch-beta-0-2-rrknu6",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-2-3-q7qvku",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "meadow quartz delta canvas pilot",
+   "path": "TaskMem/beta/Memory/fact-0-2-3.md",
+   "tree_parent": "branch-beta-0-2-rrknu6",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-0-2-4-aa2uub",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "signal alpha orbit quartz pilot",
+   "path": "TaskMem/beta/Memory/fact-0-2-4.md",
+   "tree_parent": "branch-beta-0-2-rrknu6",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-beta-1-ssvb8u",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "beta",
+   "title": "summit signal",
+   "path": "TaskMem/beta/Memory/trunk-1.md",
+   "tree_parent": "core-memory-beta-gujssb"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-1-0-itcstc",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "signal ledger",
+   "path": "TaskMem/beta/Memory/branch-1-0.md",
+   "tree_parent": "trunk-beta-1-ssvb8u"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-0-0-lqmk92",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "delta pilot pilot thread pilot",
+   "path": "TaskMem/beta/Memory/fact-1-0-0.md",
+   "tree_parent": "branch-beta-1-0-itcstc",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-0-1-d2a8r6",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "delta cedar pilot lumen signal",
+   "path": "TaskMem/beta/Memory/fact-1-0-1.md",
+   "tree_parent": "branch-beta-1-0-itcstc",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-0-2-24cda5",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "orbit stone alpha cedar vector",
+   "path": "TaskMem/beta/Memory/fact-1-0-2.md",
+   "tree_parent": "branch-beta-1-0-itcstc",
+   "type": "reference",
+   "health": [
+    {
+     "code": "duplicate",
+     "severity": "warning",
+     "target": "fact-beta-1-0-3-1orplm",
+     "detail": "same title as fact-beta-1-0-3-1orplm"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-0-3-1orplm",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "quartz river beacon thread signal",
+   "path": "TaskMem/beta/Memory/fact-1-0-3.md",
+   "tree_parent": "branch-beta-1-0-itcstc",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-0-4-628unq",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "pilot signal prism harbor beacon",
+   "path": "TaskMem/beta/Memory/fact-1-0-4.md",
+   "tree_parent": "branch-beta-1-0-itcstc",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-0-5-fqraeb",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "alpha ember signal pilot beacon",
+   "path": "TaskMem/beta/Memory/fact-1-0-5.md",
+   "tree_parent": "branch-beta-1-0-itcstc",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-0-6-ftb4ko",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "prism ledger orbit orbit lumen",
+   "path": "TaskMem/beta/Memory/fact-1-0-6.md",
+   "tree_parent": "branch-beta-1-0-itcstc",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-1-1-bbefrr",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "quartz summit",
+   "path": "TaskMem/beta/Memory/branch-1-1.md",
+   "tree_parent": "trunk-beta-1-ssvb8u"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-1-0-42qcd8",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "ember thread harbor vector meadow",
+   "path": "TaskMem/beta/Memory/fact-1-1-0.md",
+   "tree_parent": "branch-beta-1-1-bbefrr",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-1-1-3vff96",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "meadow orbit summit stone thread",
+   "path": "TaskMem/beta/Memory/fact-1-1-1.md",
+   "tree_parent": "branch-beta-1-1-bbefrr",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-1-2-j0o4a9",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "signal orbit vector alpha meadow",
+   "path": "TaskMem/beta/Memory/fact-1-1-2.md",
+   "tree_parent": "branch-beta-1-1-bbefrr",
+   "type": "reference",
+   "health": [
+    {
+     "code": "dead_link",
+     "severity": "warning",
+     "target": "Old plan",
+     "detail": "links to Old plan, which is no note in the vault"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-1-3-fv3qaf",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "alpha orbit meadow prism meadow",
+   "path": "TaskMem/beta/Memory/fact-1-1-3.md",
+   "tree_parent": "branch-beta-1-1-bbefrr",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-1-4-dtbijq",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "summit harbor prism ember harbor",
+   "path": "TaskMem/beta/Memory/fact-1-1-4.md",
+   "tree_parent": "branch-beta-1-1-bbefrr",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-1-5-s7cffh",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "meadow harbor orbit ember pilot",
+   "path": "TaskMem/beta/Memory/fact-1-1-5.md",
+   "tree_parent": "branch-beta-1-1-bbefrr",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-1-2-i6ub03",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "prism river",
+   "path": "TaskMem/beta/Memory/branch-1-2.md",
+   "tree_parent": "trunk-beta-1-ssvb8u"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-2-0-jfv43j",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "lumen meadow thread prism canvas",
+   "path": "TaskMem/beta/Memory/fact-1-2-0.md",
+   "tree_parent": "branch-beta-1-2-i6ub03",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-2-1-iogjqq",
+   "kind": "fact",
+   "state": "archived",
+   "realm": "beta",
+   "title": "quartz delta ledger beacon ember",
+   "path": "TaskMem/beta/Memory/fact-1-2-1.md",
+   "tree_parent": "branch-beta-1-2-i6ub03",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-2-2-ma9hh2",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "thread ledger alpha stone vector",
+   "path": "TaskMem/beta/Memory/fact-1-2-2.md",
+   "tree_parent": "branch-beta-1-2-i6ub03",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-2-3-gvp1pi",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "cedar vector canvas alpha vector",
+   "path": "TaskMem/beta/Memory/fact-1-2-3.md",
+   "tree_parent": "branch-beta-1-2-i6ub03",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-2-4-ieup42",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "signal thread cedar delta orbit",
+   "path": "TaskMem/beta/Memory/fact-1-2-4.md",
+   "tree_parent": "branch-beta-1-2-i6ub03",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-2-5-r13hqb",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "stone prism stone summit quartz",
+   "path": "TaskMem/beta/Memory/fact-1-2-5.md",
+   "tree_parent": "branch-beta-1-2-i6ub03",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-1-2-6-mij69u",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "river beacon quartz summit summit",
+   "path": "TaskMem/beta/Memory/fact-1-2-6.md",
+   "tree_parent": "branch-beta-1-2-i6ub03",
+   "type": "reference",
+   "health": [
+    {
+     "code": "missing_path",
+     "severity": "warning",
+     "target": "/home/demo/beta/notes.txt",
+     "detail": "path /home/demo/beta/notes.txt does not exist on this machine"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-beta-2-4gdlbn",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "beta",
+   "title": "orbit beacon",
+   "path": "TaskMem/beta/Memory/trunk-2.md",
+   "tree_parent": "core-memory-beta-gujssb"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-2-0-mnbk2q",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "harbor quartz",
+   "path": "TaskMem/beta/Memory/branch-2-0.md",
+   "tree_parent": "trunk-beta-2-4gdlbn"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-0-0-8kufjb",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "canvas canvas vector harbor delta",
+   "path": "TaskMem/beta/Memory/fact-2-0-0.md",
+   "tree_parent": "branch-beta-2-0-mnbk2q",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-0-1-ufvcr7",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "beacon cedar ember stone lumen",
+   "path": "TaskMem/beta/Memory/fact-2-0-1.md",
+   "tree_parent": "branch-beta-2-0-mnbk2q",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-0-2-rh13bi",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "orbit river alpha meadow vector",
+   "path": "TaskMem/beta/Memory/fact-2-0-2.md",
+   "tree_parent": "branch-beta-2-0-mnbk2q",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-0-3-e84i00",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "pilot ember alpha prism summit",
+   "path": "TaskMem/beta/Memory/fact-2-0-3.md",
+   "tree_parent": "branch-beta-2-0-mnbk2q",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-0-4-6at2hr",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "quartz alpha pilot prism prism",
+   "path": "TaskMem/beta/Memory/fact-2-0-4.md",
+   "tree_parent": "branch-beta-2-0-mnbk2q",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-0-5-cidtnr",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "ember summit summit meadow alpha",
+   "path": "TaskMem/beta/Memory/fact-2-0-5.md",
+   "tree_parent": "branch-beta-2-0-mnbk2q",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-beta-2-0-tlmhs5",
+   "kind": "summary",
+   "state": "active",
+   "realm": "beta",
+   "title": "Summary vector beacon",
+   "path": "TaskMem/beta/Summaries/sum-2-0.md",
+   "tree_parent": "branch-beta-2-0-mnbk2q"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-2-1-arat3l",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "pilot ledger",
+   "path": "TaskMem/beta/Memory/branch-2-1.md",
+   "tree_parent": "trunk-beta-2-4gdlbn"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-0-asncfj",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "summit orbit delta stone lumen",
+   "path": "TaskMem/beta/Memory/fact-2-1-0.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-1-31f7pu",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "beacon orbit lumen orbit harbor",
+   "path": "TaskMem/beta/Memory/fact-2-1-1.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-2-cu467h",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "cedar cedar harbor prism prism",
+   "path": "TaskMem/beta/Memory/fact-2-1-2.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "project",
+   "health": [
+    {
+     "code": "superseded_ref",
+     "severity": "warning",
+     "target": "fact-alpha-0-0-0-lsu5gl",
+     "detail": "cites fact-alpha-0-0-0-lsu5gl, which is superseded"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-3-k94sq0",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "canvas river delta summit harbor",
+   "path": "TaskMem/beta/Memory/fact-2-1-3.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-4-n4buui",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "thread meadow lumen summit delta",
+   "path": "TaskMem/beta/Memory/fact-2-1-4.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-5-d9cot7",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "stone meadow river alpha prism",
+   "path": "TaskMem/beta/Memory/fact-2-1-5.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-6-ajoivr",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "ledger vector thread ember stone",
+   "path": "TaskMem/beta/Memory/fact-2-1-6.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-1-7-5u4qlf",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "prism meadow orbit canvas harbor",
+   "path": "TaskMem/beta/Memory/fact-2-1-7.md",
+   "tree_parent": "branch-beta-2-1-arat3l",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-beta-2-1-20fg5k",
+   "kind": "summary",
+   "state": "active",
+   "realm": "beta",
+   "title": "Summary quartz ledger",
+   "path": "TaskMem/beta/Summaries/sum-2-1.md",
+   "tree_parent": "branch-beta-2-1-arat3l"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-beta-2-2-a1te0e",
+   "kind": "branch",
+   "state": "active",
+   "realm": "beta",
+   "title": "ledger pilot",
+   "path": "TaskMem/beta/Memory/branch-2-2.md",
+   "tree_parent": "trunk-beta-2-4gdlbn"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-2-0-6aktpv",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "cedar thread meadow cedar alpha",
+   "path": "TaskMem/beta/Memory/fact-2-2-0.md",
+   "tree_parent": "branch-beta-2-2-a1te0e",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-2-1-lm5tk8",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "pilot canvas harbor harbor ember",
+   "path": "TaskMem/beta/Memory/fact-2-2-1.md",
+   "tree_parent": "branch-beta-2-2-a1te0e",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-2-2-138062",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "beta",
+   "title": "vector vector cedar canvas meadow",
+   "path": "TaskMem/beta/Memory/fact-2-2-2.md",
+   "tree_parent": "branch-beta-2-2-a1te0e",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-2-3-gt0rv9",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "delta pilot pilot cedar ember",
+   "path": "TaskMem/beta/Memory/fact-2-2-3.md",
+   "tree_parent": "branch-beta-2-2-a1te0e",
+   "type": "project",
+   "health": [
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-beta-2-2-4-qjomis",
+   "kind": "fact",
+   "state": "active",
+   "realm": "beta",
+   "title": "ember meadow pilot vector river",
+   "path": "TaskMem/beta/Memory/fact-2-2-4.md",
+   "tree_parent": "branch-beta-2-2-a1te0e",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-beta-2-2-ae0eo5",
+   "kind": "summary",
+   "state": "active",
+   "realm": "beta",
+   "title": "Summary ember vector",
+   "path": "TaskMem/beta/Summaries/sum-2-2.md",
+   "tree_parent": "branch-beta-2-2-a1te0e"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 1,
+   "order": 0,
+   "key": "pm:projbetal6smli",
+   "kind": "project",
+   "state": "active",
+   "realm": "beta",
+   "title": "Project beta",
+   "path": "Projects/Project beta/Project beta.md",
+   "tree_parent": "realm-beta-5to955"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 2,
+   "order": 0,
+   "key": "pm:wavebeta0pg94lk",
+   "kind": "wave",
+   "state": "archived",
+   "realm": "beta",
+   "title": "W00 summit alpha",
+   "path": "Projects/Project beta/W00/W00.md",
+   "tree_parent": "pm:projbetal6smli"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "pm:taskbeta005qagr7",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "EMBER DELTA - summit stone beacon prism",
+   "path": "Projects/Project beta/W00/_tasks/task-0-0.md",
+   "tree_parent": "pm:wavebeta0pg94lk",
+   "progress": 100,
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subbeta000lsgjfa",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "V canvas thread orbit",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-0-0.md",
+   "tree_parent": "pm:taskbeta005qagr7",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:subbeta0014unebo",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B1 harbor lumen signal",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-0-1.md",
+   "tree_parent": "pm:taskbeta005qagr7",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 1,
+   "key": "pm:taskbeta0199ejt5",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "CEDAR PILOT - stone orbit beacon ember",
+   "path": "Projects/Project beta/W00/_tasks/task-0-1.md",
+   "tree_parent": "pm:wavebeta0pg94lk",
+   "progress": 100,
+   "size": "L",
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subbeta010vdc1pa",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B1 cedar orbit stone",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-1-0.md",
+   "tree_parent": "pm:taskbeta0199ejt5",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 2,
+   "key": "pm:taskbeta02flc6i1",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "EMBER HARBOR - lumen signal thread meadow",
+   "path": "Projects/Project beta/W00/_tasks/task-0-2.md",
+   "tree_parent": "pm:wavebeta0pg94lk",
+   "progress": 100,
+   "size": "L",
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 3,
+   "key": "pm:taskbeta03abtobo",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "THREAD PILOT - ember ledger meadow cedar",
+   "path": "Projects/Project beta/W00/_tasks/task-0-3.md",
+   "tree_parent": "pm:wavebeta0pg94lk",
+   "progress": 100,
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subbeta0309c7d4b",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "V orbit signal pilot",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-3-0.md",
+   "tree_parent": "pm:taskbeta03abtobo",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:subbeta031202eql",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "V prism thread cedar",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-3-1.md",
+   "tree_parent": "pm:taskbeta03abtobo",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 2,
+   "key": "pm:subbeta032m5t9dd",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "R lumen lumen prism",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-3-2.md",
+   "tree_parent": "pm:taskbeta03abtobo",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 4,
+   "key": "pm:taskbeta04qgrtu0",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "CANVAS RIVER - ember delta quartz alpha",
+   "path": "Projects/Project beta/W00/_tasks/task-0-4.md",
+   "tree_parent": "pm:wavebeta0pg94lk",
+   "progress": 100,
+   "size": "S",
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subbeta0408nmvn9",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "P signal signal harbor",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-4-0.md",
+   "tree_parent": "pm:taskbeta04qgrtu0",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 5,
+   "key": "pm:taskbeta05prnom0",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "THREAD QUARTZ - lumen thread quartz river",
+   "path": "Projects/Project beta/W00/_tasks/task-0-5.md",
+   "tree_parent": "pm:wavebeta0pg94lk",
+   "progress": 100,
+   "size": "M",
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:subbeta050p6iao6",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B1 vector cedar harbor",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-5-0.md",
+   "tree_parent": "pm:taskbeta05prnom0",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:subbeta051ivkr9h",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B2 quartz prism quartz",
+   "path": "Projects/Project beta/W00/_tasks/sub-0-5-1.md",
+   "tree_parent": "pm:taskbeta05prnom0",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 3,
+   "order": 0,
+   "key": "pm:wavebeta1seohfp",
+   "kind": "wave",
+   "state": "archived",
+   "realm": "beta",
+   "title": "W01 orbit thread",
+   "path": "Projects/Project beta/W01/W01.md",
+   "tree_parent": "pm:wavebeta0pg94lk"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:taskbeta10jj7egi",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "THREAD QUARTZ - cedar pilot prism quartz",
+   "path": "Projects/Project beta/W01/_tasks/task-1-0.md",
+   "tree_parent": "pm:wavebeta1seohfp",
+   "progress": 100,
+   "size": "L",
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subbeta1005nb515",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B1 orbit thread canvas",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-0-0.md",
+   "tree_parent": "pm:taskbeta10jj7egi",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:subbeta101kme0ed",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "V canvas lumen ledger",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-0-1.md",
+   "tree_parent": "pm:taskbeta10jj7egi",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 1,
+   "key": "pm:taskbeta114s0i90",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "PILOT CANVAS - summit summit ember vector",
+   "path": "Projects/Project beta/W01/_tasks/task-1-1.md",
+   "tree_parent": "pm:wavebeta1seohfp",
+   "progress": 100,
+   "size": "S",
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subbeta110mmjgrk",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "R orbit canvas thread",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-1-0.md",
+   "tree_parent": "pm:taskbeta114s0i90",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:subbeta111crm2vl",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "P thread ledger meadow",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-1-1.md",
+   "tree_parent": "pm:taskbeta114s0i90",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 2,
+   "key": "pm:taskbeta12c19de3",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "BEACON STONE - vector river ember orbit",
+   "path": "Projects/Project beta/W01/_tasks/task-1-2.md",
+   "tree_parent": "pm:wavebeta1seohfp",
+   "progress": 100,
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subbeta120gbh87v",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "R ledger quartz pilot",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-2-0.md",
+   "tree_parent": "pm:taskbeta12c19de3",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:subbeta121t7m484",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B2 beacon stone river",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-2-1.md",
+   "tree_parent": "pm:taskbeta12c19de3",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 2,
+   "key": "pm:subbeta122moobfm",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B1 prism beacon beacon",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-2-2.md",
+   "tree_parent": "pm:taskbeta12c19de3",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 3,
+   "key": "pm:taskbeta13l1ut2d",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "BEACON LUMEN - delta signal pilot signal",
+   "path": "Projects/Project beta/W01/_tasks/task-1-3.md",
+   "tree_parent": "pm:wavebeta1seohfp",
+   "progress": 100,
+   "size": "M",
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subbeta130efkpo0",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "R signal river orbit",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-3-0.md",
+   "tree_parent": "pm:taskbeta13l1ut2d",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:subbeta1317qtiuc",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "B2 river canvas beacon",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-3-1.md",
+   "tree_parent": "pm:taskbeta13l1ut2d",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 4,
+   "key": "pm:taskbeta14a2opi6",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "SIGNAL ORBIT - stone vector signal ember",
+   "path": "Projects/Project beta/W01/_tasks/task-1-4.md",
+   "tree_parent": "pm:wavebeta1seohfp",
+   "progress": 100,
+   "size": "M",
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:subbeta1404sen9e",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "R pilot harbor signal",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-4-0.md",
+   "tree_parent": "pm:taskbeta14a2opi6",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:subbeta141o5b1u5",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "R thread alpha canvas",
+   "path": "Projects/Project beta/W01/_tasks/sub-1-4-1.md",
+   "tree_parent": "pm:taskbeta14a2opi6",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "pm:wavebeta2san5jp",
+   "kind": "wave",
+   "state": "active",
+   "realm": "beta",
+   "title": "W02 stone meadow",
+   "path": "Projects/Project beta/W02/W02.md",
+   "tree_parent": "pm:wavebeta1seohfp"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 0,
+   "key": "pm:taskbeta20vgq4qg",
+   "kind": "task",
+   "state": "cancelled",
+   "realm": "beta",
+   "role": "branch",
+   "title": "THREAD STONE - canvas beacon lumen thread",
+   "path": "Projects/Project beta/W02/_tasks/task-2-0.md",
+   "tree_parent": "pm:wavebeta2san5jp",
+   "progress": 30,
+   "priority": "high"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 1,
+   "key": "pm:taskbeta21u9oe0i",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "THREAD RIVER - stone thread beacon river",
+   "path": "Projects/Project beta/W02/_tasks/task-2-1.md",
+   "tree_parent": "pm:wavebeta2san5jp",
+   "progress": 100,
+   "size": "M",
+   "priority": "medium"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "pm:subbeta210kts3f3",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "leaf",
+   "title": "V cedar meadow meadow",
+   "path": "Projects/Project beta/W02/_tasks/sub-2-1-0.md",
+   "tree_parent": "pm:taskbeta21u9oe0i",
+   "size": "S"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 5,
+   "order": 2,
+   "key": "pm:taskbeta223982u1",
+   "kind": "task",
+   "state": "done",
+   "realm": "beta",
+   "role": "branch",
+   "title": "SIGNAL CANVAS - stone pilot lumen canvas",
+   "path": "Projects/Project beta/W02/_tasks/task-2-2.md",
+   "tree_parent": "pm:wavebeta2san5jp",
+   "progress": 100,
+   "priority": "low"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "ses-claude-beta-0-eohd5d",
+   "kind": "session",
+   "state": "live",
+   "realm": "beta",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "claude session 0",
+   "path": "TaskMem/beta/Sessions/ses-0.md",
+   "tree_parent": "pm:taskbeta21u9oe0i",
+   "host": "host-a",
+   "heartbeat": "2026-12-11T10:00:00Z",
+   "session_id": "sess-beta-0"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 7,
+   "order": 0,
+   "key": "sub-claude-beta-0-t0ruek",
+   "kind": "sub",
+   "state": "live",
+   "realm": "beta",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "sub-agent 0",
+   "path": "TaskMem/beta/Sessions/sub-0.md",
+   "tree_parent": "ses-claude-beta-0-eohd5d",
+   "host": "host-a",
+   "session_id": "sess-beta-0",
+   "agent_type": "general-purpose"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 6,
+   "order": 0,
+   "key": "ses-claude-beta-1-lopqoi",
+   "kind": "session",
+   "state": "live",
+   "realm": "beta",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "claude session 1",
+   "path": "TaskMem/beta/Sessions/ses-1.md",
+   "tree_parent": "pm:taskbeta223982u1",
+   "host": "host-b",
+   "heartbeat": "2026-12-11T10:00:00Z",
+   "session_id": "sess-beta-1"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 7,
+   "order": 0,
+   "key": "sub-claude-beta-1-o9q8f7",
+   "kind": "sub",
+   "state": "live",
+   "realm": "beta",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "sub-agent 1",
+   "path": "TaskMem/beta/Sessions/sub-1.md",
+   "tree_parent": "ses-claude-beta-1-lopqoi",
+   "host": "host-b",
+   "session_id": "sess-beta-1",
+   "agent_type": "general-purpose"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 1,
+   "order": 0,
+   "key": "ses-claude-beta-idle-e1pvjj",
+   "kind": "session",
+   "state": "live",
+   "realm": "beta",
+   "ai": "claude",
+   "client": "claude-code",
+   "title": "claude session idle",
+   "path": "TaskMem/beta/Sessions/ses-idle.md",
+   "tree_parent": "realm-beta-5to955",
+   "heartbeat": "2026-12-11T10:00:00Z",
+   "session_id": "sess-beta-idle"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 0,
+   "order": 0,
+   "key": "realm-global-poanq3",
+   "kind": "realm",
+   "state": "active",
+   "realm": "global",
+   "title": "Realm global",
+   "path": "TaskMem/global/realm-global.md",
+   "tree_parent": null
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 1,
+   "order": 0,
+   "key": "core-memory-global-sj2onl",
+   "kind": "core",
+   "state": "active",
+   "realm": "global",
+   "title": "Memory global",
+   "path": "TaskMem/global/Memory/core.md",
+   "tree_parent": "realm-global-poanq3"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-global-0-clfo18",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "global",
+   "title": "quartz summit",
+   "path": "TaskMem/global/Memory/trunk-0.md",
+   "tree_parent": "core-memory-global-sj2onl"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-0-0-333vie",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "delta canvas",
+   "path": "TaskMem/global/Memory/branch-0-0.md",
+   "tree_parent": "trunk-global-0-clfo18"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-0-0-m81e3r",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "beacon river stone lumen harbor",
+   "path": "TaskMem/global/Memory/fact-0-0-0.md",
+   "tree_parent": "branch-global-0-0-333vie",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-0-1-aa8vci",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "canvas canvas delta summit ledger",
+   "path": "TaskMem/global/Memory/fact-0-0-1.md",
+   "tree_parent": "branch-global-0-0-333vie",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-0-2-ukqjtt",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "orbit alpha canvas meadow orbit",
+   "path": "TaskMem/global/Memory/fact-0-0-2.md",
+   "tree_parent": "branch-global-0-0-333vie",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-0-3-a694gk",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "cedar river lumen quartz orbit",
+   "path": "TaskMem/global/Memory/fact-0-0-3.md",
+   "tree_parent": "branch-global-0-0-333vie",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-0-4-p68e3j",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "harbor lumen orbit signal harbor",
+   "path": "TaskMem/global/Memory/fact-0-0-4.md",
+   "tree_parent": "branch-global-0-0-333vie",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-0-5-dnb3c6",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "alpha thread summit meadow quartz",
+   "path": "TaskMem/global/Memory/fact-0-0-5.md",
+   "tree_parent": "branch-global-0-0-333vie",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "duplicate",
+     "severity": "warning",
+     "target": "fact-global-0-1-0-eok1o4",
+     "detail": "same title as fact-global-0-1-0-eok1o4"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-0-1-eh4ogo",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "signal cedar",
+   "path": "TaskMem/global/Memory/branch-0-1.md",
+   "tree_parent": "trunk-global-0-clfo18"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-1-0-eok1o4",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "harbor thread signal delta signal",
+   "path": "TaskMem/global/Memory/fact-0-1-0.md",
+   "tree_parent": "branch-global-0-1-eh4ogo",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-1-1-jkcrdk",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "alpha canvas vector canvas pilot",
+   "path": "TaskMem/global/Memory/fact-0-1-1.md",
+   "tree_parent": "branch-global-0-1-eh4ogo",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-1-2-l1pcg5",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "alpha lumen ledger summit river",
+   "path": "TaskMem/global/Memory/fact-0-1-2.md",
+   "tree_parent": "branch-global-0-1-eh4ogo",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-1-3-tgaosi",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "orbit thread summit signal ledger",
+   "path": "TaskMem/global/Memory/fact-0-1-3.md",
+   "tree_parent": "branch-global-0-1-eh4ogo",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-1-4-9dgde4",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "summit pilot delta pilot river",
+   "path": "TaskMem/global/Memory/fact-0-1-4.md",
+   "tree_parent": "branch-global-0-1-eh4ogo",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-1-5-74s7un",
+   "kind": "fact",
+   "state": "archived",
+   "realm": "global",
+   "title": "ledger delta cedar alpha quartz",
+   "path": "TaskMem/global/Memory/fact-0-1-5.md",
+   "tree_parent": "branch-global-0-1-eh4ogo",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-0-2-9heua2",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "ledger cedar",
+   "path": "TaskMem/global/Memory/branch-0-2.md",
+   "tree_parent": "trunk-global-0-clfo18"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-2-0-amf92a",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "delta cedar thread signal cedar",
+   "path": "TaskMem/global/Memory/fact-0-2-0.md",
+   "tree_parent": "branch-global-0-2-9heua2",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-2-1-fvaul8",
+   "kind": "fact",
+   "state": "archived",
+   "realm": "global",
+   "title": "pilot alpha cedar quartz signal",
+   "path": "TaskMem/global/Memory/fact-0-2-1.md",
+   "tree_parent": "branch-global-0-2-9heua2",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-2-2-gv361k",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "delta beacon pilot beacon quartz",
+   "path": "TaskMem/global/Memory/fact-0-2-2.md",
+   "tree_parent": "branch-global-0-2-9heua2",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "dead_link",
+     "severity": "warning",
+     "target": "Old plan",
+     "detail": "links to Old plan, which is no note in the vault"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-0-2-3-oh1i5g",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "river stone beacon summit pilot",
+   "path": "TaskMem/global/Memory/fact-0-2-3.md",
+   "tree_parent": "branch-global-0-2-9heua2",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-global-0-2-ma2l71",
+   "kind": "summary",
+   "state": "active",
+   "realm": "global",
+   "title": "Summary lumen meadow",
+   "path": "TaskMem/global/Summaries/sum-0-2.md",
+   "tree_parent": "branch-global-0-2-9heua2"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-global-1-k5gaad",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "global",
+   "title": "thread quartz",
+   "path": "TaskMem/global/Memory/trunk-1.md",
+   "tree_parent": "core-memory-global-sj2onl"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-1-0-hlr61h",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "lumen lumen",
+   "path": "TaskMem/global/Memory/branch-1-0.md",
+   "tree_parent": "trunk-global-1-k5gaad"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-0-0-rq7885",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "quartz vector prism signal delta",
+   "path": "TaskMem/global/Memory/fact-1-0-0.md",
+   "tree_parent": "branch-global-1-0-hlr61h",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-0-1-2urd5d",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "beacon harbor beacon pilot orbit",
+   "path": "TaskMem/global/Memory/fact-1-0-1.md",
+   "tree_parent": "branch-global-1-0-hlr61h",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-0-2-vhj762",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "ledger canvas summit thread river",
+   "path": "TaskMem/global/Memory/fact-1-0-2.md",
+   "tree_parent": "branch-global-1-0-hlr61h",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-0-3-d7tf04",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "beacon orbit stone cedar cedar",
+   "path": "TaskMem/global/Memory/fact-1-0-3.md",
+   "tree_parent": "branch-global-1-0-hlr61h",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-0-4-afa1b2",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "global",
+   "title": "lumen cedar stone canvas thread",
+   "path": "TaskMem/global/Memory/fact-1-0-4.md",
+   "tree_parent": "branch-global-1-0-hlr61h",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-global-1-0-fnaari",
+   "kind": "summary",
+   "state": "active",
+   "realm": "global",
+   "title": "Summary river orbit",
+   "path": "TaskMem/global/Summaries/sum-1-0.md",
+   "tree_parent": "branch-global-1-0-hlr61h"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-1-1-4sas1m",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "alpha vector",
+   "path": "TaskMem/global/Memory/branch-1-1.md",
+   "tree_parent": "trunk-global-1-k5gaad"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-1-0-9hq831",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "orbit delta quartz canvas stone",
+   "path": "TaskMem/global/Memory/fact-1-1-0.md",
+   "tree_parent": "branch-global-1-1-4sas1m",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-1-1-sa0aju",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "meadow river canvas prism beacon",
+   "path": "TaskMem/global/Memory/fact-1-1-1.md",
+   "tree_parent": "branch-global-1-1-4sas1m",
+   "type": "reference",
+   "health": [
+    {
+     "code": "missing_path",
+     "severity": "warning",
+     "target": "/home/demo/global/notes.txt",
+     "detail": "path /home/demo/global/notes.txt does not exist on this machine"
+    },
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-1-2-4sisk0",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "stone harbor river river canvas",
+   "path": "TaskMem/global/Memory/fact-1-1-2.md",
+   "tree_parent": "branch-global-1-1-4sas1m",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-1-3-au8q3q",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "delta river summit vector stone",
+   "path": "TaskMem/global/Memory/fact-1-1-3.md",
+   "tree_parent": "branch-global-1-1-4sas1m",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-1-4-18cp0j",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "global",
+   "title": "river ledger meadow stone ember",
+   "path": "TaskMem/global/Memory/fact-1-1-4.md",
+   "tree_parent": "branch-global-1-1-4sas1m",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-1-5-7o94o6",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "stone beacon ember thread ember",
+   "path": "TaskMem/global/Memory/fact-1-1-5.md",
+   "tree_parent": "branch-global-1-1-4sas1m",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-1-6-nmdej5",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "alpha lumen vector thread prism",
+   "path": "TaskMem/global/Memory/fact-1-1-6.md",
+   "tree_parent": "branch-global-1-1-4sas1m",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-1-2-lqdvmj",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "signal canvas",
+   "path": "TaskMem/global/Memory/branch-1-2.md",
+   "tree_parent": "trunk-global-1-k5gaad"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": true,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-2-0-q9lq08",
+   "kind": "fact",
+   "state": "archived",
+   "realm": "global",
+   "title": "vector vector signal beacon delta",
+   "path": "TaskMem/global/Memory/fact-1-2-0.md",
+   "tree_parent": "branch-global-1-2-lqdvmj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-2-1-pv3jp0",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "stone meadow thread vector delta",
+   "path": "TaskMem/global/Memory/fact-1-2-1.md",
+   "tree_parent": "branch-global-1-2-lqdvmj",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-2-2-tvif66",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "canvas ledger meadow harbor meadow",
+   "path": "TaskMem/global/Memory/fact-1-2-2.md",
+   "tree_parent": "branch-global-1-2-lqdvmj",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-2-3-u8ofsn",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "meadow canvas harbor stone canvas",
+   "path": "TaskMem/global/Memory/fact-1-2-3.md",
+   "tree_parent": "branch-global-1-2-lqdvmj",
+   "type": "project",
+   "health": [
+    {
+     "code": "superseded_ref",
+     "severity": "warning",
+     "target": "fact-alpha-0-0-0-lsu5gl",
+     "detail": "cites fact-alpha-0-0-0-lsu5gl, which is superseded"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-2-4-btf86q",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "global",
+   "title": "ember pilot lumen cedar signal",
+   "path": "TaskMem/global/Memory/fact-1-2-4.md",
+   "tree_parent": "branch-global-1-2-lqdvmj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-1-2-5-v23k2m",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "orbit prism pilot cedar thread",
+   "path": "TaskMem/global/Memory/fact-1-2-5.md",
+   "tree_parent": "branch-global-1-2-lqdvmj",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 2,
+   "order": 0,
+   "key": "trunk-global-2-pmjaq0",
+   "kind": "trunk",
+   "state": "active",
+   "realm": "global",
+   "title": "orbit river",
+   "path": "TaskMem/global/Memory/trunk-2.md",
+   "tree_parent": "core-memory-global-sj2onl"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-2-0-ijkc1g",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "ember stone",
+   "path": "TaskMem/global/Memory/branch-2-0.md",
+   "tree_parent": "trunk-global-2-pmjaq0"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-0-0-6g89sv",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "cedar alpha ember vector pilot",
+   "path": "TaskMem/global/Memory/fact-2-0-0.md",
+   "tree_parent": "branch-global-2-0-ijkc1g",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-0-1-t2257d",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "harbor ember alpha pilot prism",
+   "path": "TaskMem/global/Memory/fact-2-0-1.md",
+   "tree_parent": "branch-global-2-0-ijkc1g",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-0-2-lv79qq",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "stone canvas canvas cedar canvas",
+   "path": "TaskMem/global/Memory/fact-2-0-2.md",
+   "tree_parent": "branch-global-2-0-ijkc1g",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-0-3-e427ra",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "beacon stone pilot lumen alpha",
+   "path": "TaskMem/global/Memory/fact-2-0-3.md",
+   "tree_parent": "branch-global-2-0-ijkc1g",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-0-4-31hdcb",
+   "kind": "fact",
+   "state": "superseded",
+   "realm": "global",
+   "title": "alpha harbor signal signal lumen",
+   "path": "TaskMem/global/Memory/fact-2-0-4.md",
+   "tree_parent": "branch-global-2-0-ijkc1g",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-0-5-htb4cq",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "meadow delta ember cedar beacon",
+   "path": "TaskMem/global/Memory/fact-2-0-5.md",
+   "tree_parent": "branch-global-2-0-ijkc1g",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-0-6-g2bsuf",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "meadow signal alpha vector ledger",
+   "path": "TaskMem/global/Memory/fact-2-0-6.md",
+   "tree_parent": "branch-global-2-0-ijkc1g",
+   "type": "project",
+   "health": [
+    {
+     "code": "closed_target",
+     "severity": "info",
+     "target": "pm:done",
+     "detail": "links to task 'ORBIT LEDGER', which is done"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-2-1-ngaov7",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "cedar prism",
+   "path": "TaskMem/global/Memory/branch-2-1.md",
+   "tree_parent": "trunk-global-2-pmjaq0"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-1-0-oo7m4r",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "stone cedar meadow river alpha",
+   "path": "TaskMem/global/Memory/fact-2-1-0.md",
+   "tree_parent": "branch-global-2-1-ngaov7",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-1-1-i86pag",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "pilot signal thread lumen harbor",
+   "path": "TaskMem/global/Memory/fact-2-1-1.md",
+   "tree_parent": "branch-global-2-1-ngaov7",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-1-2-uj8skh",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "prism orbit harbor beacon vector",
+   "path": "TaskMem/global/Memory/fact-2-1-2.md",
+   "tree_parent": "branch-global-2-1-ngaov7",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-1-3-2fi80n",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "prism ledger orbit river alpha",
+   "path": "TaskMem/global/Memory/fact-2-1-3.md",
+   "tree_parent": "branch-global-2-1-ngaov7",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-1-4-kce2nv",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "vector signal canvas vector ledger",
+   "path": "TaskMem/global/Memory/fact-2-1-4.md",
+   "tree_parent": "branch-global-2-1-ngaov7",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-global-2-1-mdppgd",
+   "kind": "summary",
+   "state": "active",
+   "realm": "global",
+   "title": "Summary meadow thread",
+   "path": "TaskMem/global/Summaries/sum-2-1.md",
+   "tree_parent": "branch-global-2-1-ngaov7"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 3,
+   "order": 0,
+   "key": "branch-global-2-2-blp831",
+   "kind": "branch",
+   "state": "active",
+   "realm": "global",
+   "title": "alpha canvas",
+   "path": "TaskMem/global/Memory/branch-2-2.md",
+   "tree_parent": "trunk-global-2-pmjaq0"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-0-sclr1a",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "harbor alpha beacon ledger signal",
+   "path": "TaskMem/global/Memory/fact-2-2-0.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-1-6ejgev",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "stone signal alpha summit stone",
+   "path": "TaskMem/global/Memory/fact-2-2-1.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "feedback",
+   "health": [
+    {
+     "code": "duplicate",
+     "severity": "warning",
+     "target": "fact-global-2-2-2-2jgh99",
+     "detail": "same title as fact-global-2-2-2-2jgh99"
+    }
+   ]
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-2-2jgh99",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "summit harbor prism ember vector",
+   "path": "TaskMem/global/Memory/fact-2-2-2.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-3-6lpscl",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "harbor canvas signal signal harbor",
+   "path": "TaskMem/global/Memory/fact-2-2-3.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-4-rj0qlg",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "cedar ledger pilot quartz ember",
+   "path": "TaskMem/global/Memory/fact-2-2-4.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-5-5kiddb",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "thread ember beacon meadow ledger",
+   "path": "TaskMem/global/Memory/fact-2-2-5.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "reference"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-6-tnhaco",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "pilot orbit vector orbit ledger",
+   "path": "TaskMem/global/Memory/fact-2-2-6.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "feedback"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "fact-global-2-2-7-lmame1",
+   "kind": "fact",
+   "state": "active",
+   "realm": "global",
+   "title": "cedar thread delta prism canvas",
+   "path": "TaskMem/global/Memory/fact-2-2-7.md",
+   "tree_parent": "branch-global-2-2-blp831",
+   "type": "project"
+  },
+  {
+   "created": "2026-12-01",
+   "updated": "2026-12-10",
+   "archived": false,
+   "depth": 4,
+   "order": 0,
+   "key": "sum-global-2-2-42g3n1",
+   "kind": "summary",
+   "state": "active",
+   "realm": "global",
+   "title": "Summary prism alpha",
+   "path": "TaskMem/global/Summaries/sum-2-2.md",
+   "tree_parent": "branch-global-2-2-blp831"
+  }
+ ],
+ "edges": [
+  {
+   "source": "core-memory-alpha-terjib",
+   "target": "realm-alpha-aa1pe8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-alpha-0-985n7q",
+   "target": "core-memory-alpha-terjib",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-0-0-h1fvds",
+   "target": "trunk-alpha-0-985n7q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-0-lsu5gl",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-1-ev4056",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-2-t5s8it",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-3-9dud5g",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-4-dfhr1c",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-5-59go5n",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-6-t080li",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-7-cm7p8g",
+   "target": "branch-alpha-0-0-h1fvds",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-0-1-3hnldt",
+   "target": "trunk-alpha-0-985n7q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-1-0-2fo390",
+   "target": "branch-alpha-0-1-3hnldt",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-1-1-s9pe1b",
+   "target": "branch-alpha-0-1-3hnldt",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-1-2-a1jsjb",
+   "target": "branch-alpha-0-1-3hnldt",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-1-0-2fo390",
+   "target": "fact-alpha-0-1-2-a1jsjb",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-alpha-0-1-3-sjnlmd",
+   "target": "branch-alpha-0-1-3hnldt",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-0-2-60koqm",
+   "target": "trunk-alpha-0-985n7q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-2-0-743ubg",
+   "target": "branch-alpha-0-2-60koqm",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-2-1-3gugja",
+   "target": "branch-alpha-0-2-60koqm",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-1-3-sjnlmd",
+   "target": "fact-alpha-0-2-1-3gugja",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-alpha-0-2-2-of7nsh",
+   "target": "branch-alpha-0-2-60koqm",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-2-3-hs5v9m",
+   "target": "branch-alpha-0-2-60koqm",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-2-4-vh48l3",
+   "target": "branch-alpha-0-2-60koqm",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-alpha-1-hqo056",
+   "target": "core-memory-alpha-terjib",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-1-0-fdkha7",
+   "target": "trunk-alpha-1-hqo056",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-0-gm7nt5",
+   "target": "branch-alpha-1-0-fdkha7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-1-6fjt82",
+   "target": "branch-alpha-1-0-fdkha7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-2-t9db8m",
+   "target": "branch-alpha-1-0-fdkha7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-3-15suit",
+   "target": "branch-alpha-1-0-fdkha7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-4-48rarb",
+   "target": "branch-alpha-1-0-fdkha7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-5-cmd27a",
+   "target": "branch-alpha-1-0-fdkha7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-6-3t3276",
+   "target": "branch-alpha-1-0-fdkha7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-1-1-vplc6p",
+   "target": "trunk-alpha-1-hqo056",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-1-0-a69jsd",
+   "target": "branch-alpha-1-1-vplc6p",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-1-2-a1jsjb",
+   "target": "fact-alpha-1-1-0-a69jsd",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-alpha-1-1-1-pk5msb",
+   "target": "branch-alpha-1-1-vplc6p",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-1-2-l92ids",
+   "target": "branch-alpha-1-1-vplc6p",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-1-3-v6fp79",
+   "target": "branch-alpha-1-1-vplc6p",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-1-4-6k19dh",
+   "target": "branch-alpha-1-1-vplc6p",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-1-5-e5kua5",
+   "target": "branch-alpha-1-1-vplc6p",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-alpha-1-1-ir63u3",
+   "target": "branch-alpha-1-1-vplc6p",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-1-2-q9p6rj",
+   "target": "trunk-alpha-1-hqo056",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-2-0-9r1hqs",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-1-2-l92ids",
+   "target": "fact-alpha-1-2-0-9r1hqs",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-alpha-1-2-1-ua1upc",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-2-2-434aa5",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-2-3-j3sldc",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-2-4-k4j2g9",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-2-5-pnvekl",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-2-6-t1jm6r",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-2-7-2epdka",
+   "target": "branch-alpha-1-2-q9p6rj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-0-0-1-ev4056",
+   "target": "fact-alpha-1-2-7-2epdka",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "trunk-alpha-2-4gus5a",
+   "target": "core-memory-alpha-terjib",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-2-0-7868ql",
+   "target": "trunk-alpha-2-4gus5a",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-0-0-ev5ndi",
+   "target": "branch-alpha-2-0-7868ql",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-0-1-up3hl9",
+   "target": "branch-alpha-2-0-7868ql",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-0-2-hdrs1f",
+   "target": "branch-alpha-2-0-7868ql",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-0-3-kf8s44",
+   "target": "branch-alpha-2-0-7868ql",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-0-4-crveah",
+   "target": "branch-alpha-2-0-7868ql",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-0-5-5grcmj",
+   "target": "branch-alpha-2-0-7868ql",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-1-0-2-t9db8m",
+   "target": "fact-alpha-2-0-5-5grcmj",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "sum-alpha-2-0-s6lut3",
+   "target": "branch-alpha-2-0-7868ql",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-2-1-fue0o8",
+   "target": "trunk-alpha-2-4gus5a",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-1-0-v1kesp",
+   "target": "branch-alpha-2-1-fue0o8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-1-1-q3ij6h",
+   "target": "branch-alpha-2-1-fue0o8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-1-2-pvccav",
+   "target": "branch-alpha-2-1-fue0o8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-1-3-h745hs",
+   "target": "branch-alpha-2-1-fue0o8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-1-4-84lrfi",
+   "target": "branch-alpha-2-1-fue0o8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-1-5-i8p60q",
+   "target": "branch-alpha-2-1-fue0o8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-1-6-b3kur7",
+   "target": "branch-alpha-2-1-fue0o8",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-alpha-2-2-ct9eop",
+   "target": "trunk-alpha-2-4gus5a",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-2-0-9mliag",
+   "target": "branch-alpha-2-2-ct9eop",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-2-1-fo56lp",
+   "target": "branch-alpha-2-2-ct9eop",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-2-2-99i4nj",
+   "target": "branch-alpha-2-2-ct9eop",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-2-3-7kum3e",
+   "target": "branch-alpha-2-2-ct9eop",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-2-4-at1f3t",
+   "target": "branch-alpha-2-2-ct9eop",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-alpha-2-2-5-r1tuac",
+   "target": "branch-alpha-2-2-ct9eop",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "realm-alpha-aa1pe8",
+   "target": "pm:projalphaksfl9c",
+   "type": "task_cores",
+   "tree": true
+  },
+  {
+   "source": "pm:wavealpha0v7ok91",
+   "target": "pm:projalphaksfl9c",
+   "type": "parent",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha00i8m5vt",
+   "target": "pm:wavealpha0v7ok91",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha0002n4jmn",
+   "target": "pm:taskalpha00i8m5vt",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha01bqa9oh",
+   "target": "pm:wavealpha0v7ok91",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha010epgenl",
+   "target": "pm:taskalpha01bqa9oh",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha0111lu0ba",
+   "target": "pm:taskalpha01bqa9oh",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha0272p5nq",
+   "target": "pm:wavealpha0v7ok91",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha020oiprp9",
+   "target": "pm:taskalpha0272p5nq",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha021f839f5",
+   "target": "pm:taskalpha0272p5nq",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha022a9s26e",
+   "target": "pm:taskalpha0272p5nq",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha03ljvi0l",
+   "target": "pm:wavealpha0v7ok91",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha04df6ljr",
+   "target": "pm:wavealpha0v7ok91",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha040aofcgk",
+   "target": "pm:taskalpha04df6ljr",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha041addvdt",
+   "target": "pm:taskalpha04df6ljr",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:wavealpha1451nlj",
+   "target": "pm:wavealpha0v7ok91",
+   "type": "parent",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha10n18lbc",
+   "target": "pm:wavealpha1451nlj",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha10n18lbc",
+   "target": "pm:taskalpha04df6ljr",
+   "type": "dependencies",
+   "tree": false
+  },
+  {
+   "source": "pm:taskalpha11gg9oii",
+   "target": "pm:wavealpha1451nlj",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha110lp3p4t",
+   "target": "pm:taskalpha11gg9oii",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha12hk3me8",
+   "target": "pm:wavealpha1451nlj",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha13mqhie4",
+   "target": "pm:wavealpha1451nlj",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha130m4fs96",
+   "target": "pm:taskalpha13mqhie4",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha13112gin3",
+   "target": "pm:taskalpha13mqhie4",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha14t99eua",
+   "target": "pm:wavealpha1451nlj",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha140bqdv87",
+   "target": "pm:taskalpha14t99eua",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha151lglcb",
+   "target": "pm:wavealpha1451nlj",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha1505ucke7",
+   "target": "pm:taskalpha151lglcb",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:wavealpha2dutcav",
+   "target": "pm:wavealpha1451nlj",
+   "type": "parent",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha207138n4",
+   "target": "pm:wavealpha2dutcav",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha200lo04ea",
+   "target": "pm:taskalpha207138n4",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha214tqjup",
+   "target": "pm:wavealpha2dutcav",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha210n46b1q",
+   "target": "pm:taskalpha214tqjup",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskalpha214tqjup",
+   "target": "pm:taskalpha207138n4",
+   "type": "dependencies",
+   "tree": false
+  },
+  {
+   "source": "pm:taskalpha22khpsil",
+   "target": "pm:wavealpha2dutcav",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subalpha220niebek",
+   "target": "pm:taskalpha22khpsil",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-alpha-0-getkog",
+   "target": "pm:taskalpha214tqjup",
+   "type": "task",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-alpha-0-getkog",
+   "target": "realm-alpha-aa1pe8",
+   "type": "up",
+   "tree": false
+  },
+  {
+   "source": "sub-claude-alpha-0-fm5s97",
+   "target": "ses-claude-alpha-0-getkog",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-alpha-1-cccq2t",
+   "target": "pm:taskalpha22khpsil",
+   "type": "task",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-alpha-1-cccq2t",
+   "target": "realm-alpha-aa1pe8",
+   "type": "up",
+   "tree": false
+  },
+  {
+   "source": "sub-claude-alpha-1-4urnpj",
+   "target": "ses-claude-alpha-1-cccq2t",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-alpha-idle-fthcpg",
+   "target": "realm-alpha-aa1pe8",
+   "type": "up",
+   "tree": false
+  },
+  {
+   "source": "core-memory-beta-gujssb",
+   "target": "realm-beta-5to955",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-beta-0-378n75",
+   "target": "core-memory-beta-gujssb",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-0-0-hvnua9",
+   "target": "trunk-beta-0-378n75",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-0-qmau2e",
+   "target": "branch-beta-0-0-hvnua9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-1-if8rco",
+   "target": "branch-beta-0-0-hvnua9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-0-qmau2e",
+   "target": "fact-beta-0-0-1-if8rco",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-0-0-2-nibro5",
+   "target": "branch-beta-0-0-hvnua9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-3-kgu87k",
+   "target": "branch-beta-0-0-hvnua9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-4-6fobs3",
+   "target": "branch-beta-0-0-hvnua9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-5-15sbr4",
+   "target": "branch-beta-0-0-hvnua9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-beta-0-0-l5m8ii",
+   "target": "branch-beta-0-0-hvnua9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-0-1-tkk9p9",
+   "target": "trunk-beta-0-378n75",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-0-12sue4",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-1-q8bk66",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-2-7n6hp8",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-3-tb5hek",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-1-if8rco",
+   "target": "fact-beta-0-1-3-tb5hek",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-0-1-4-ooketl",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-5-g16sem",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-4-6fobs3",
+   "target": "fact-beta-0-1-5-g16sem",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-0-1-6-q8bhan",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-7-kfjo2m",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-beta-0-1-r8dl2u",
+   "target": "branch-beta-0-1-tkk9p9",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-0-2-rrknu6",
+   "target": "trunk-beta-0-378n75",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-2-0-pslc3c",
+   "target": "branch-beta-0-2-rrknu6",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-2-1-j2555n",
+   "target": "branch-beta-0-2-rrknu6",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-2-2-8ved4b",
+   "target": "branch-beta-0-2-rrknu6",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-2-3-q7qvku",
+   "target": "branch-beta-0-2-rrknu6",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-5-15sbr4",
+   "target": "fact-beta-0-2-3-q7qvku",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-0-2-4-aa2uub",
+   "target": "branch-beta-0-2-rrknu6",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-beta-1-ssvb8u",
+   "target": "core-memory-beta-gujssb",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-1-0-itcstc",
+   "target": "trunk-beta-1-ssvb8u",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-0-0-lqmk92",
+   "target": "branch-beta-1-0-itcstc",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-0-1-d2a8r6",
+   "target": "branch-beta-1-0-itcstc",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-0-2-24cda5",
+   "target": "branch-beta-1-0-itcstc",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-0-3-1orplm",
+   "target": "branch-beta-1-0-itcstc",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-0-4-628unq",
+   "target": "branch-beta-1-0-itcstc",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-0-5-fqraeb",
+   "target": "branch-beta-1-0-itcstc",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-0-6-ftb4ko",
+   "target": "branch-beta-1-0-itcstc",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-1-1-bbefrr",
+   "target": "trunk-beta-1-ssvb8u",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-1-0-42qcd8",
+   "target": "branch-beta-1-1-bbefrr",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-1-1-3vff96",
+   "target": "branch-beta-1-1-bbefrr",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-1-2-j0o4a9",
+   "target": "branch-beta-1-1-bbefrr",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-1-3-fv3qaf",
+   "target": "branch-beta-1-1-bbefrr",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-1-4-dtbijq",
+   "target": "branch-beta-1-1-bbefrr",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-2-4-aa2uub",
+   "target": "fact-beta-1-1-4-dtbijq",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-1-1-5-s7cffh",
+   "target": "branch-beta-1-1-bbefrr",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-1-2-i6ub03",
+   "target": "trunk-beta-1-ssvb8u",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-2-0-jfv43j",
+   "target": "branch-beta-1-2-i6ub03",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-2-1-iogjqq",
+   "target": "branch-beta-1-2-i6ub03",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-2-2-ma9hh2",
+   "target": "branch-beta-1-2-i6ub03",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-0-0-qmau2e",
+   "target": "fact-beta-1-2-2-ma9hh2",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-1-2-3-gvp1pi",
+   "target": "branch-beta-1-2-i6ub03",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-2-4-ieup42",
+   "target": "branch-beta-1-2-i6ub03",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-2-5-r13hqb",
+   "target": "branch-beta-1-2-i6ub03",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-1-2-6-mij69u",
+   "target": "branch-beta-1-2-i6ub03",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-beta-2-4gdlbn",
+   "target": "core-memory-beta-gujssb",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-2-0-mnbk2q",
+   "target": "trunk-beta-2-4gdlbn",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-0-0-8kufjb",
+   "target": "branch-beta-2-0-mnbk2q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-0-1-ufvcr7",
+   "target": "branch-beta-2-0-mnbk2q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-0-2-rh13bi",
+   "target": "branch-beta-2-0-mnbk2q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-2-2-8ved4b",
+   "target": "fact-beta-2-0-2-rh13bi",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-2-0-3-e84i00",
+   "target": "branch-beta-2-0-mnbk2q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-0-4-6at2hr",
+   "target": "branch-beta-2-0-mnbk2q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-0-5-cidtnr",
+   "target": "branch-beta-2-0-mnbk2q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-beta-2-0-tlmhs5",
+   "target": "branch-beta-2-0-mnbk2q",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-2-1-arat3l",
+   "target": "trunk-beta-2-4gdlbn",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-1-0-asncfj",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-3-tb5hek",
+   "target": "fact-beta-2-1-0-asncfj",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-2-1-1-31f7pu",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-1-2-cu467h",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-1-3-k94sq0",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-1-4-n4buui",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-0-4-6at2hr",
+   "target": "fact-beta-2-1-4-n4buui",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-2-1-5-d9cot7",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-1-6-ajoivr",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-1-7-5u4qlf",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-beta-2-1-20fg5k",
+   "target": "branch-beta-2-1-arat3l",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-beta-2-2-a1te0e",
+   "target": "trunk-beta-2-4gdlbn",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-2-0-6aktpv",
+   "target": "branch-beta-2-2-a1te0e",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-2-1-lm5tk8",
+   "target": "branch-beta-2-2-a1te0e",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-2-2-138062",
+   "target": "branch-beta-2-2-a1te0e",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-0-1-0-12sue4",
+   "target": "fact-beta-2-2-2-138062",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-beta-2-2-3-gt0rv9",
+   "target": "branch-beta-2-2-a1te0e",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-beta-2-2-4-qjomis",
+   "target": "branch-beta-2-2-a1te0e",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-beta-2-2-ae0eo5",
+   "target": "branch-beta-2-2-a1te0e",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "realm-beta-5to955",
+   "target": "pm:projbetal6smli",
+   "type": "task_cores",
+   "tree": true
+  },
+  {
+   "source": "pm:wavebeta0pg94lk",
+   "target": "pm:projbetal6smli",
+   "type": "parent",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta005qagr7",
+   "target": "pm:wavebeta0pg94lk",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta000lsgjfa",
+   "target": "pm:taskbeta005qagr7",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta0014unebo",
+   "target": "pm:taskbeta005qagr7",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta0199ejt5",
+   "target": "pm:wavebeta0pg94lk",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta010vdc1pa",
+   "target": "pm:taskbeta0199ejt5",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta02flc6i1",
+   "target": "pm:wavebeta0pg94lk",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta03abtobo",
+   "target": "pm:wavebeta0pg94lk",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta0309c7d4b",
+   "target": "pm:taskbeta03abtobo",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta031202eql",
+   "target": "pm:taskbeta03abtobo",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta032m5t9dd",
+   "target": "pm:taskbeta03abtobo",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta04qgrtu0",
+   "target": "pm:wavebeta0pg94lk",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta0408nmvn9",
+   "target": "pm:taskbeta04qgrtu0",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta05prnom0",
+   "target": "pm:wavebeta0pg94lk",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta050p6iao6",
+   "target": "pm:taskbeta05prnom0",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta051ivkr9h",
+   "target": "pm:taskbeta05prnom0",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:wavebeta1seohfp",
+   "target": "pm:wavebeta0pg94lk",
+   "type": "parent",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta10jj7egi",
+   "target": "pm:wavebeta1seohfp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta1005nb515",
+   "target": "pm:taskbeta10jj7egi",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta101kme0ed",
+   "target": "pm:taskbeta10jj7egi",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta10jj7egi",
+   "target": "pm:taskbeta05prnom0",
+   "type": "dependencies",
+   "tree": false
+  },
+  {
+   "source": "pm:taskbeta114s0i90",
+   "target": "pm:wavebeta1seohfp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta110mmjgrk",
+   "target": "pm:taskbeta114s0i90",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta111crm2vl",
+   "target": "pm:taskbeta114s0i90",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta114s0i90",
+   "target": "pm:taskbeta10jj7egi",
+   "type": "dependencies",
+   "tree": false
+  },
+  {
+   "source": "pm:taskbeta12c19de3",
+   "target": "pm:wavebeta1seohfp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta120gbh87v",
+   "target": "pm:taskbeta12c19de3",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta121t7m484",
+   "target": "pm:taskbeta12c19de3",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta122moobfm",
+   "target": "pm:taskbeta12c19de3",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta12c19de3",
+   "target": "pm:taskbeta114s0i90",
+   "type": "dependencies",
+   "tree": false
+  },
+  {
+   "source": "pm:taskbeta13l1ut2d",
+   "target": "pm:wavebeta1seohfp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta130efkpo0",
+   "target": "pm:taskbeta13l1ut2d",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta1317qtiuc",
+   "target": "pm:taskbeta13l1ut2d",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta13l1ut2d",
+   "target": "pm:taskbeta12c19de3",
+   "type": "dependencies",
+   "tree": false
+  },
+  {
+   "source": "pm:taskbeta14a2opi6",
+   "target": "pm:wavebeta1seohfp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta1404sen9e",
+   "target": "pm:taskbeta14a2opi6",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta141o5b1u5",
+   "target": "pm:taskbeta14a2opi6",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:wavebeta2san5jp",
+   "target": "pm:wavebeta1seohfp",
+   "type": "parent",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta20vgq4qg",
+   "target": "pm:wavebeta2san5jp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta21u9oe0i",
+   "target": "pm:wavebeta2san5jp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "pm:subbeta210kts3f3",
+   "target": "pm:taskbeta21u9oe0i",
+   "type": "parentId",
+   "tree": true
+  },
+  {
+   "source": "pm:taskbeta223982u1",
+   "target": "pm:wavebeta2san5jp",
+   "type": "projectId",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-beta-0-eohd5d",
+   "target": "pm:taskbeta21u9oe0i",
+   "type": "task",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-beta-0-eohd5d",
+   "target": "realm-beta-5to955",
+   "type": "up",
+   "tree": false
+  },
+  {
+   "source": "sub-claude-beta-0-t0ruek",
+   "target": "ses-claude-beta-0-eohd5d",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-beta-1-lopqoi",
+   "target": "pm:taskbeta223982u1",
+   "type": "task",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-beta-1-lopqoi",
+   "target": "realm-beta-5to955",
+   "type": "up",
+   "tree": false
+  },
+  {
+   "source": "sub-claude-beta-1-o9q8f7",
+   "target": "ses-claude-beta-1-lopqoi",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "ses-claude-beta-idle-e1pvjj",
+   "target": "realm-beta-5to955",
+   "type": "up",
+   "tree": false
+  },
+  {
+   "source": "core-memory-global-sj2onl",
+   "target": "realm-global-poanq3",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-global-0-clfo18",
+   "target": "core-memory-global-sj2onl",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-0-0-333vie",
+   "target": "trunk-global-0-clfo18",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-0-0-m81e3r",
+   "target": "branch-global-0-0-333vie",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-0-1-aa8vci",
+   "target": "branch-global-0-0-333vie",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-0-2-ukqjtt",
+   "target": "branch-global-0-0-333vie",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-0-3-a694gk",
+   "target": "branch-global-0-0-333vie",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-0-4-p68e3j",
+   "target": "branch-global-0-0-333vie",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-0-5-dnb3c6",
+   "target": "branch-global-0-0-333vie",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-0-1-eh4ogo",
+   "target": "trunk-global-0-clfo18",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-0-eok1o4",
+   "target": "branch-global-0-1-eh4ogo",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-1-jkcrdk",
+   "target": "branch-global-0-1-eh4ogo",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-2-l1pcg5",
+   "target": "branch-global-0-1-eh4ogo",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-3-tgaosi",
+   "target": "branch-global-0-1-eh4ogo",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-4-9dgde4",
+   "target": "branch-global-0-1-eh4ogo",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-5-74s7un",
+   "target": "branch-global-0-1-eh4ogo",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-0-2-9heua2",
+   "target": "trunk-global-0-clfo18",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-2-0-amf92a",
+   "target": "branch-global-0-2-9heua2",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-2-1-fvaul8",
+   "target": "branch-global-0-2-9heua2",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-2-2-gv361k",
+   "target": "branch-global-0-2-9heua2",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-2-3-oh1i5g",
+   "target": "branch-global-0-2-9heua2",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-global-0-2-ma2l71",
+   "target": "branch-global-0-2-9heua2",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-global-1-k5gaad",
+   "target": "core-memory-global-sj2onl",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-1-0-hlr61h",
+   "target": "trunk-global-1-k5gaad",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-0-0-rq7885",
+   "target": "branch-global-1-0-hlr61h",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-0-1-2urd5d",
+   "target": "branch-global-1-0-hlr61h",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-0-2-vhj762",
+   "target": "branch-global-1-0-hlr61h",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-0-3-d7tf04",
+   "target": "branch-global-1-0-hlr61h",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-0-4-afa1b2",
+   "target": "branch-global-1-0-hlr61h",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-3-tgaosi",
+   "target": "fact-global-1-0-4-afa1b2",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "sum-global-1-0-fnaari",
+   "target": "branch-global-1-0-hlr61h",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-1-1-4sas1m",
+   "target": "trunk-global-1-k5gaad",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-1-0-9hq831",
+   "target": "branch-global-1-1-4sas1m",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-1-1-sa0aju",
+   "target": "branch-global-1-1-4sas1m",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-1-2-4sisk0",
+   "target": "branch-global-1-1-4sas1m",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-1-3-au8q3q",
+   "target": "branch-global-1-1-4sas1m",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-1-4-18cp0j",
+   "target": "branch-global-1-1-4sas1m",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-0-1-1-jkcrdk",
+   "target": "fact-global-1-1-4-18cp0j",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-global-1-1-5-7o94o6",
+   "target": "branch-global-1-1-4sas1m",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-1-6-nmdej5",
+   "target": "branch-global-1-1-4sas1m",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-1-2-lqdvmj",
+   "target": "trunk-global-1-k5gaad",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-2-0-q9lq08",
+   "target": "branch-global-1-2-lqdvmj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-2-1-pv3jp0",
+   "target": "branch-global-1-2-lqdvmj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-2-2-tvif66",
+   "target": "branch-global-1-2-lqdvmj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-2-3-u8ofsn",
+   "target": "branch-global-1-2-lqdvmj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-2-4-btf86q",
+   "target": "branch-global-1-2-lqdvmj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-2-2-tvif66",
+   "target": "fact-global-1-2-4-btf86q",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-global-1-2-5-v23k2m",
+   "target": "branch-global-1-2-lqdvmj",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "trunk-global-2-pmjaq0",
+   "target": "core-memory-global-sj2onl",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-2-0-ijkc1g",
+   "target": "trunk-global-2-pmjaq0",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-0-0-6g89sv",
+   "target": "branch-global-2-0-ijkc1g",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-0-1-t2257d",
+   "target": "branch-global-2-0-ijkc1g",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-0-2-lv79qq",
+   "target": "branch-global-2-0-ijkc1g",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-0-3-e427ra",
+   "target": "branch-global-2-0-ijkc1g",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-0-4-31hdcb",
+   "target": "branch-global-2-0-ijkc1g",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-1-1-4-18cp0j",
+   "target": "fact-global-2-0-4-31hdcb",
+   "type": "supersedes",
+   "tree": false
+  },
+  {
+   "source": "fact-global-2-0-5-htb4cq",
+   "target": "branch-global-2-0-ijkc1g",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-0-6-g2bsuf",
+   "target": "branch-global-2-0-ijkc1g",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-2-1-ngaov7",
+   "target": "trunk-global-2-pmjaq0",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-1-0-oo7m4r",
+   "target": "branch-global-2-1-ngaov7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-1-1-i86pag",
+   "target": "branch-global-2-1-ngaov7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-1-2-uj8skh",
+   "target": "branch-global-2-1-ngaov7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-1-3-2fi80n",
+   "target": "branch-global-2-1-ngaov7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-1-4-kce2nv",
+   "target": "branch-global-2-1-ngaov7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-global-2-1-mdppgd",
+   "target": "branch-global-2-1-ngaov7",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "branch-global-2-2-blp831",
+   "target": "trunk-global-2-pmjaq0",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-0-sclr1a",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-1-6ejgev",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-2-2jgh99",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-3-6lpscl",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-4-rj0qlg",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-5-5kiddb",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-6-tnhaco",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "fact-global-2-2-7-lmame1",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  },
+  {
+   "source": "sum-global-2-2-42g3n1",
+   "target": "branch-global-2-2-blp831",
+   "type": "up",
+   "tree": true
+  }
+ ],
+ "stats": {
+  "nodes": 305,
+  "edges": 332,
+  "unresolved": 0,
+  "ms": 12,
+  "health": {
+   "facts": 143,
+   "flagged": 20,
+   "problems": 28,
+   "by_code": {
+    "dead_link": 4,
+    "closed_target": 12,
+    "missing_path": 4,
+    "superseded_ref": 4,
+    "duplicate": 4
+   },
+   "unchecked_paths": 2
+  }
+ },
+ "warnings": []
+}

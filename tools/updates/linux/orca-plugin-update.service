@@ -1,0 +1,13 @@
+[Unit]
+Description=Update installed Orca plugins (orca plugin update --all)
+Documentation=https://github.com/dev-6845284/tram-kit/blob/main/README.md#releasing-and-updates
+
+[Service]
+Type=oneshot
+# Installed here by install.sh. Uses $ORCA_CLI_COMMAND, else orca-ide on PATH (never bare `orca`).
+ExecStart=%h/.local/share/orca-plugin-update/orca-plugin-update.sh
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+#Environment=ORCA_CLI_COMMAND=/path/to/orca-ide
+SyslogIdentifier=orca-plugin-update
+Nice=10
+TimeoutStartSec=10min

@@ -1,0 +1,30 @@
+# Dependabot version updates for TRAM Kit.
+# Docs: https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+#
+# Note: the npm packages in build/ are bundled into panel/vendor by
+# `npm run build`. A Dependabot PR only bumps package.json and the lockfile;
+# rebuild panel/vendor on the branch before merging, or the panel keeps
+# running the old bundle.
+
+version: 2
+updates:
+  # Libraries bundled into the graph panel, plus the build/type-check tools.
+  - package-ecosystem: "npm"
+    directory: "/build"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      graph-libs:
+        patterns: ["sigma", "@sigma/*", "graphology*"]
+      dev-tools:
+        dependency-type: "development"
+
+  # Actions used by .github/workflows (pinned by SHA; Dependabot updates the SHA and the tag comment).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions:
+        patterns: ["*"]

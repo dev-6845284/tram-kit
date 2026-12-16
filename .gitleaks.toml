@@ -1,0 +1,9 @@
+# gitleaks config: the default rules, plus one allowlisted file.
+# test/fixtures/graph.json is synthetic data from tools/make-fixture.mjs; its random
+# node ids look like API keys to the generic-api-key rule. It holds no real data.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "synthetic TRAM graph fixture (tools/make-fixture.mjs)"
+paths = ['''^test/fixtures/graph\.json$''']

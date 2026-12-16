@@ -1,0 +1,22 @@
+{
+  "name": "tram-kit-graph-build",
+  "private": true,
+  "type": "module",
+  "description": "Bundles the npm libraries the TRAM Kit graph panel uses into panel/vendor (Orca panels cannot import bare npm packages).",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@sigma/node-image": "4.0.2",
+    "graphology": "0.26.0",
+    "graphology-layout-forceatlas2": "0.10.1",
+    "sigma": "4.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "esbuild": "0.28.2",
+    "graphology-types": "0.24.8",
+    "lucide-static": "1.89.0",
+    "typescript": "7.0.2"
+  }
+}

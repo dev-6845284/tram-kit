@@ -1,0 +1,12 @@
+var a=1;export{a};
+/*! Bundled license information:
+
+graphlib-x/dist/index.js:
+  (*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE *)
+
+lodash/lodash.js:
+  (**
+   * @license
+   * Lodash <https://lodash.com/>
+   *)
+*/

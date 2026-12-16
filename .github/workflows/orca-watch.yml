@@ -1,0 +1,61 @@
+# Watches Orca releases for plugin API changes (docs/orca-compat.md). Once a day, compares the
+# pinned typings in tools/ci/orca-types with the newest Orca release's (from stablyai/orca, no
+# Orca install), and opens one issue per Orca version whose typings differ. A difference in a
+# line TRAM Kit uses is labelled orca-breaking.
+name: Orca watch
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Orca tag (vX.Y.Z) or latest'
+        default: latest
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  typings:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Compare pinned Orca typings with the release
+        id: diff
+        run: |
+          set +e
+          node tools/ci/orca-upstream.mjs "${{ inputs.tag || 'latest' }}" --json > diff.json
+          code=$?
+          set -e
+          cat diff.json
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "tag=$(node -p "require('./diff.json').tag")" >> "$GITHUB_OUTPUT"
+          test "$code" -le 3 -a "$code" -ne 2
+      - name: Open an issue for this Orca version
+        if: steps.diff.outputs.code == '1' || steps.diff.outputs.code == '3'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.diff.outputs.tag }}
+          BREAKING: ${{ steps.diff.outputs.code == '3' }}
+        run: |
+          title="Orca $TAG changed the plugin typings"
+          if gh issue list --state all --search "\"$title\" in:title" --json number -q '.[0].number' | grep -q .; then
+            echo "issue already exists"; exit 0
+          fi
+          label=orca-api
+          if [ "$BREAKING" = true ]; then label=orca-breaking; fi
+          gh label create "$label" --force >/dev/null
+          {
+            echo "Orca $TAG's plugin typings differ from tools/ci/orca-types."
+            echo
+            echo '```json'; cat diff.json; echo '```'
+            echo
+            echo 'Follow docs/orca-compat.md "When the watch fires": update Orca locally,'
+            echo '`node tools/ci/orca-types.mjs update`, `orca plugin validate .`, `orca plugin test .`, shot the panel.'
+          } > body.md
+          gh issue create --title "$title" --label "$label" --body-file body.md

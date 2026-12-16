@@ -1,0 +1,98 @@
+# Build check and tests on every push and pull request. No secrets are used.
+#
+# Not run here, because they need Orca's CLI (shipped only inside the Orca app, not on npm):
+# `orca plugin validate .` and `orca plugin test .` (the release script runs both locally; see
+# AGENTS.md, "Before you finish").
+#
+# tsc runs against the pinned Orca typings in tools/ci/orca-types (tsconfig.json extends
+# .orca/types, which `orca plugin types` writes locally and .gitignore keeps out). The release
+# script checks that the pinned copy matches the local Orca (`node tools/ci/orca-types.mjs check`).
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: build/package-lock.json
+      # Installs build/package.json outside the plugin folder (build/deps.mjs) and writes
+      # .orca/build-deps.json, which tsconfig.json extends for @types/node. No install scripts run
+      # (also set in build/.npmrc): esbuild's platform binary is an optional dependency.
+      - name: Install build dependencies
+        run: node build/deps.mjs install --ignore-scripts
+      # tsconfig.json extends .orca/types (esbuild reads it too); see the note at the top.
+      - name: Install pinned Orca plugin typings
+        run: node tools/ci/orca-types.mjs install
+      # Rebuilds panel/vendor (fails on eval / new Function: Orca's panel CSP) and checks that
+      # the committed bundle matches what the pinned build dependencies produce.
+      - name: Build vendor bundle and CSP check
+        working-directory: build
+        run: node build.mjs
+      - name: Committed vendor bundle is up to date
+        run: git diff --exit-code -- panel/vendor
+      # Same files `orca plugin test` runs (every *.test.* outside node_modules and dot-folders),
+      # under plain node:test. tools/ci/register.mjs maps `orca/testing` to a node:test +
+      # node:assert/strict stand-in and transpiles .ts with esbuild. The worker-mount suites
+      # (worker, theme-import, demo-worker) need Orca's mockHost / mountWorker, so they run only
+      # under `orca plugin test`.
+      - name: Tests (node --test)
+        run: |
+          files=$(find . -path '*/node_modules' -prune -o -path './.*' -prune -o \
+            -type f -regex '.*\.test\.\(ts\|tsx\|mts\|js\|jsx\|mjs\)$' -print \
+            | grep -v -e 'src/worker/worker\.test\.ts$' -e 'src/worker/theme-import\.test\.ts$' -e 'src/worker/demo-worker\.test\.ts$' | sort)
+          echo "$files"
+          # shellcheck disable=SC2086
+          node --import ./tools/ci/register.mjs --test $files
+      - name: Type check (tsc)
+        run: node build/deps.mjs tsc -p .
+
+  # The same tests and tsc on Windows, where Orca also runs the worker (paths, spawning tm and
+  # ssh.exe). The vendor bundle check above is platform-neutral and runs only on Linux.
+  windows-tests:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: build/package-lock.json
+      # Installs build/package.json outside the plugin folder (build/deps.mjs) and writes
+      # .orca/build-deps.json, which tsconfig.json extends for @types/node. No install scripts run
+      # (also set in build/.npmrc): esbuild's platform binary is an optional dependency.
+      - name: Install build dependencies
+        run: node build/deps.mjs install --ignore-scripts
+      - name: Install pinned Orca plugin typings
+        run: node tools/ci/orca-types.mjs install
+      - name: Tests (node --test)
+        run: |
+          files=$(find . -path '*/node_modules' -prune -o -path './.*' -prune -o \
+            -type f -regex '.*\.test\.\(ts\|tsx\|mts\|js\|jsx\|mjs\)$' -print \
+            | grep -v -e 'src/worker/worker\.test\.ts$' -e 'src/worker/theme-import\.test\.ts$' -e 'src/worker/demo-worker\.test\.ts$' | sort)
+          echo "$files"
+          # shellcheck disable=SC2086
+          node --import ./tools/ci/register.mjs --test $files
+      - name: Type check (tsc)
+        run: node build/deps.mjs tsc -p .

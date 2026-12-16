@@ -1,0 +1,36 @@
+{
+  "format": "tram.theme/1",
+  "id": "big-icons",
+  "name": "Big icons",
+  "version": "1.0.0",
+  "author": "TRAM Kit",
+  "description": "For low vision: nodes drawn larger as bold, plain silhouettes (one shape per kind of node) with a thick outline, and thicker lines. The state shows as the node's colour, Follow Orca's (turn on High contrast for stronger ones).",
+  "art": {
+    "mode": "full",
+    "nodes": {
+      "realm": { "file": "circle.svg" },
+      "core": { "file": "circle.svg" },
+      "trunk": { "file": "circle.svg" },
+      "branch": { "file": "circle.svg" },
+      "fact": { "file": "circle.svg" },
+      "summary": { "file": "page.svg" },
+      "tsummary": { "file": "page.svg" },
+      "project": { "file": "diamond.svg" },
+      "wave": { "file": "diamond.svg" },
+      "task": { "file": "square.svg" },
+      "session": { "file": "triangle.svg" },
+      "sub": { "file": "triangle.svg" }
+    }
+  },
+  "edges": {
+    "work": { "width": 3 },
+    "tree": { "width": 1.6 },
+    "dependencies": { "width": 2, "dash": 6, "gap": 3 },
+    "supersedes": { "width": 2, "dash": 2, "gap": 3 },
+    "agent": { "width": 1.6 },
+    "link": { "width": 1.6 }
+  },
+  "marks": { "working": { "style": "ring" } },
+  "label": { "color": "@ink" },
+  "nodeSize": 1.8
+}

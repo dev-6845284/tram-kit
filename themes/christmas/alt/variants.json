@@ -1,0 +1,20 @@
+{
+  "red-blocked": {
+    "note": "Red keeps its usual meaning: blocked = red (a gift taped shut), done = holly green, in progress = ice blue.",
+    "colors": {
+      "dark": { "progress": "#7dd3fc", "blocked": "#f43f5e", "done": "#4ade80" },
+      "light": { "progress": "#0369a1", "blocked": "#be123c", "done": "#15803d" }
+    },
+    "art": { "task": { "blocked": "alt/task-blocked-red.svg" }, "subtask": { "blocked": "alt/subtask-blocked-red.svg" } }
+  },
+  "stockings": {
+    "note": "Subtasks as stockings (empty, candy cane, half full, frozen, stuffed, coal, grey) instead of smaller boxes.",
+    "art": {
+      "subtask": {
+        "new": "alt/stocking-new.svg", "defined": "alt/stocking-defined.svg", "progress": "alt/stocking-progress.svg",
+        "blocked": "alt/stocking-blocked.svg", "done": "alt/stocking-done.svg", "canceled": "alt/stocking-coal.svg",
+        "archived": "alt/stocking-archived.svg"
+      }
+    }
+  }
+}

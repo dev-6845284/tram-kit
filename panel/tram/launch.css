@@ -1,0 +1,75 @@
+/* The Health tab as a launch-control checklist (launch.js). Sizes in rem follow the Text size setting; colours
+   come from Orca's theme (tram.css vars) plus four status colours. Every light is a glyph in its own shape
+   (go: circle ✓, to review: ring i, not checked: dashed ring ?, needs attention: diamond !, no-go: square ✕),
+   so the status never rests on colour alone, and forced colours keep the shapes. */
+:root { --go: #3fb950; --nogo: #f85149; --info: var(--ring); }
+html.light { --go: #1a7f37; --nogo: #cf222e; }
+.lc-verdict { display: flex; align-items: center; gap: .5rem; margin: .5rem .5rem .1667rem; padding: .4167rem .5rem; font-weight: 700;
+  font-size: 1.0833rem; border: 1px solid var(--border); border-left-width: .3333rem; border-radius: var(--radius); background: var(--card); }
+.lc-verdict.go { border-left-color: var(--go); }
+.lc-verdict.warn { border-left-color: var(--warn); }
+.lc-verdict.nogo { border-left-color: var(--nogo); }
+.lc-verdict-text { min-width: 0; overflow-wrap: anywhere; }
+.lc-note { margin: 0 .5rem .3333rem; }
+.lc-group { margin: .25rem 0 0; }
+.lc-h { margin: 0; font-size: inherit; }
+.lc-head, .lc-row { width: 100%; min-width: 0; display: flex; align-items: center; gap: .4167rem; text-align: left; background: none;
+  border: 0; cursor: pointer; padding: .3333rem .5rem; }
+.lc-head { font-weight: 600; border-bottom: 1px solid var(--border); }
+.lc-head:hover, .lc-row:hover { background: var(--accent); }
+.lc-head:focus-visible, .lc-row:focus-visible { outline-offset: -2px; }
+.lc-head .ic, .lc-row .ic { flex: none; }
+.lc-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lc-count, .lc-value { margin-left: auto; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+.lc-count { font-weight: normal; }
+.lc-list { list-style: none; margin: 0; padding: 0; }
+.lc-check { border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); }
+.lc-row { padding-left: 1.25rem; }
+.lc-check.warn .lc-value, .lc-check.nogo .lc-value { color: var(--fg); font-weight: 600; }
+/* At large text a long value moves under the name instead of squeezing it. */
+@container (max-width: 16rem) { .lc-row { flex-wrap: wrap; } }
+.health { container-type: inline-size; }
+
+/* The light: 1.1667rem box, glyph centred; the shape is drawn by ::before so the glyph stays upright. */
+.lc-light { position: relative; flex: none; display: inline-grid; place-items: center; width: 1.1667rem; height: 1.1667rem;
+  font-size: .75rem; font-weight: 800; line-height: 1; }
+.lc-light::before { content: ""; position: absolute; inset: 0; box-sizing: border-box; }
+.lc-glyph { position: relative; }
+.lc-light.go::before { border-radius: 50%; background: var(--go); }
+.lc-light.go { color: var(--bg); }
+.lc-light.info::before { border-radius: 50%; border: 2px solid var(--info); }
+.lc-light.info { color: var(--info); font-style: italic; font-family: Georgia, serif; }
+.lc-light.unknown::before { border-radius: 50%; border: 2px dashed var(--muted); }
+.lc-light.unknown { color: var(--muted); }
+.lc-light.warn::before { inset: 12%; transform: rotate(45deg); background: var(--warn); border-radius: 2px; }
+.lc-light.warn { color: #1f1f1f; }
+.lc-light.nogo::before { inset: 4%; background: var(--nogo); border-radius: 2px; }
+.lc-light.nogo { color: #ffffff; }
+html.light .lc-light.warn { color: #ffffff; }
+
+/* An open row: meaning, fix steps (copyable commands), details, flagged facts. */
+.lc-detail { padding: .1667rem .5rem .5rem 2.9167rem; display: flex; flex-direction: column; gap: .25rem; }
+.lc-label { margin: .25rem 0 0; font-size: .9167rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+.lc-means { margin: 0; line-height: 1.4; }
+.lc-fix { margin: 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: .3333rem; line-height: 1.4; }
+.lc-cmd { display: flex; align-items: center; gap: .3333rem; min-width: 0; margin-top: .1667rem; }
+.lc-cmd code { font-family: var(--orca-font-mono, monospace); overflow-wrap: anywhere; font-size: .9167rem; padding: .0833rem .25rem;
+  border: 1px solid var(--border); border-radius: 3px; background: var(--card); }
+.lc-lines { list-style: none; margin: .1667rem 0 0; padding: 0; color: var(--muted); font-size: .9167rem; overflow-wrap: anywhere;
+  display: flex; flex-direction: column; gap: .1667rem; }
+.lc-facts { margin: .1667rem 0 0; border-top: 1px solid color-mix(in srgb, var(--border) 50%, transparent); }
+.lc-said { display: block; margin: .1667rem .5rem; }
+.lc-said:empty { margin: 0; }
+
+/* High contrast (the panel setting): secondary text at full contrast, stronger edges. */
+.todo.hc .lc-count, .todo.hc .lc-value, .todo.hc .lc-label, .todo.hc .lc-lines, .todo.hc .lc-light.unknown { color: var(--fg); }
+.todo.hc .lc-light.unknown::before { border-color: var(--fg); }
+.todo.hc .lc-verdict, .todo.hc .lc-head { border-color: var(--fg); }
+.todo.hc .lc-cmd code { border-color: var(--fg); }
+/* Forced colours: the shapes stay as outlines in the system text colour, the glyph inside each. */
+@media (forced-colors: active) {
+  .lc-light { forced-color-adjust: none; color: CanvasText !important; }
+  .lc-light::before { background: Canvas !important; border: 2px solid CanvasText !important; }
+  .lc-light.unknown::before { border-style: dashed !important; }
+  .lc-verdict { border-left-color: CanvasText; }
+}

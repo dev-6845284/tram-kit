@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TRAM</title>
+    <link rel="stylesheet" href="./tram.css" />
+    <link rel="stylesheet" href="./launch.css" />
+  </head>
+  <body>
+    <div class="head">
+      <header class="bar" role="toolbar" aria-label="TRAM tools">
+        <input id="search" type="search" placeholder="Search notes" aria-label="Search notes (/)" autocomplete="off" />
+        <span id="demo" class="demo" role="status" aria-label="Demo mode" hidden></span>
+        <button id="filter-btn" class="icon" data-icon="funnel" title="Filter by type and state" aria-expanded="false"></button>
+        <button id="theme-btn" class="icon" data-icon="palette" title="Colour theme" aria-expanded="false"></button>
+        <span class="sep"></span>
+        <span id="vault-mode"></span>
+        <span class="sep"></span>
+        <span id="top-mode"></span>
+        <button id="legend-btn" class="icon" data-icon="circle-help" title="Help: keys and mouse (?)" aria-expanded="false"></button>
+      </header>
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <section id="filter" class="drawer" hidden aria-label="Filter"></section>
+    <section id="themes" class="drawer" hidden aria-label="Colour theme"></section>
+    <section id="legend" class="drawer" hidden aria-label="Legend"></section>
+    <div id="panes" class="panes">
+      <div id="top" class="top">
+        <section id="tree-pane" class="pane tree-pane" aria-label="Hierarchy, to-do list and memory health">
+          <div id="list-tabs" class="tabs" role="tablist" aria-label="Tree pane view">
+            <button id="tab-tree" type="button" role="tab" aria-selected="true" aria-controls="tree-view" data-mode="tree">Tree</button>
+            <button id="tab-todo" type="button" role="tab" aria-selected="false" aria-controls="todo-view" data-mode="todo" tabindex="-1">To-do</button>
+            <button id="tab-health" type="button" role="tab" aria-selected="false" aria-controls="health-view" data-mode="health" tabindex="-1" title="Health: agent setup, vault and memory checks">Health</button>
+          </div>
+          <div id="tree-view" class="pane-view" role="tabpanel" aria-labelledby="tab-tree">
+            <div id="tree-bar" class="bar small" role="toolbar" aria-label="Tree selection"></div>
+            <div id="tree" class="tree" aria-label="TaskMem hierarchy"></div>
+          </div>
+          <div id="todo-view" class="pane-view" role="tabpanel" aria-labelledby="tab-todo" hidden>
+            <div id="todo-bar" class="bar small" role="toolbar" aria-label="To-do filter and search"></div>
+            <div id="todo" class="todo" aria-label="Open tasks by project and wave"></div>
+          </div>
+          <div id="health-view" class="pane-view" role="tabpanel" aria-labelledby="tab-health" hidden>
+            <div id="health-bar" class="bar small" role="toolbar" aria-label="Health search"></div>
+            <div id="health" class="todo health" aria-label="Health checks, by group"></div>
+          </div>
+        </section>
+        <div id="gutter-x" class="gutter x" aria-label="Resize the tree and the note"></div>
+        <section id="note" class="pane note" aria-live="polite" aria-label="Note"></section>
+      </div>
+      <div id="gutter-y" class="gutter y" aria-label="Resize the tree and the graph"></div>
+      <div id="graph-bar" class="bar small graph-bar" role="toolbar" aria-label="Graph tools">
+        <span class="bar-title">Graph</span>
+        <span class="grow"></span>
+        <button id="graph-legend-btn" class="icon" data-icon="shapes" title="Legend: what the shapes, colours and lines mean" aria-label="Graph legend" aria-expanded="false" aria-controls="graph-legend"></button>
+        <button id="layout-btn" class="icon" data-icon="play" title="Run layout"></button>
+        <button id="fit-btn" class="icon" data-icon="scan" title="Fit the graph to what is shown (f)"></button>
+        <button id="refresh-btn" class="icon" data-icon="refresh-cw" title="Read the vault again"></button>
+      </div>
+      <div class="stage-wrap">
+        <main id="stage" class="stage" aria-label="Graph of TaskMem tasks, memory and agents. The tree above has the same notes for the keyboard."></main>
+        <div id="agent-hint" class="agent-hint" role="status" aria-live="polite" aria-label="Hidden agents"></div>
+        <aside id="graph-legend" class="graph-legend" aria-label="Graph legend" hidden></aside>
+      </div>
+    </div>
+    <div id="message" class="message" hidden></div>
+    <footer class="footer">
+      <div id="vault-notice" class="vault-notice" role="status" aria-live="polite"></div>
+      <div id="split" class="split" role="status" aria-live="polite"></div>
+      <div id="status" class="status"></div>
+    </footer>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

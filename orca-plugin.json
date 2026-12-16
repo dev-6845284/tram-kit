@@ -1,0 +1,258 @@
+{
+  "manifestVersion": 2,
+  "id": "tram-kit",
+  "name": "TRAM Kit",
+  "version": "0.8.0",
+  "description": "A live graph, tree and to-do of your AI agents' tasks and memory: see what each agent works on and what it remembers. Reads a TaskMem vault on this computer or over SSH and never writes to it.",
+  "icon": "listing/icon.webp",
+  "engines": {
+    "orca": ">=1.4.291"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker/index.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "tram",
+        "title": "TRAM",
+        "icon": {
+          "path": "M7.5 8h9a2.5 2.5 0 0 1 2.5 2.5v6.5a2.5 2.5 0 0 1 -2.5 2.5h-9a2.5 2.5 0 0 1 -2.5 -2.5v-6.5a2.5 2.5 0 0 1 2.5 -2.5Z M5 13.5 L19 13.5 M9.5 8 L12 5 L14.5 8 M7 2.5 L17 2.5 M12 5 L12 2.5 M8 19.5 L6.5 22 M16 19.5 L17.5 22",
+          "mode": "stroke"
+        },
+        "entry": "panel/tram/index.html",
+        "ui": "html",
+        "whenHidden": "keep"
+      }
+    ],
+    "settings": [
+      {
+        "key": "source",
+        "title": "Vault",
+        "description": "Which TaskMem vault the panel reads. Follow workspace: the SSH host's vault for workspaces on another machine; for workspaces on this computer, the vault tm-route's mode names (~/.taskmem/route.json, this computer's when it has none). Falls back to the one that is set up. The panel header has the same choice. SSH host is experimental: reading a vault over SSH may need extra troubleshooting (SSH keys, known_hosts, PATH on the host). See https://github.com/dev-6845284/tram-kit/blob/main/docs/ssh-vault.md",
+        "type": "string",
+        "default": "auto",
+        "enum": [
+          "auto",
+          "local",
+          "remote"
+        ],
+        "enumLabels": [
+          "Follow workspace",
+          "This computer",
+          "SSH host"
+        ]
+      },
+      {
+        "key": "tmPath",
+        "title": "TaskMem command (this computer)",
+        "description": "Absolute path of `tm` on this computer (the file must be named tm or taskmem, tm.exe on Windows). Leave empty to use `tm` from PATH, ~/.local/bin or tm-route's venv (~/.taskmem/venv).",
+        "type": "string",
+        "default": "",
+        "placeholder": "/home/me/taskmem/.venv/bin/tm"
+      },
+      {
+        "key": "vault",
+        "title": "Vault folder (this computer)",
+        "description": "Folder that holds TaskMem/ and Projects/ on this computer. Leave empty to use tm-route's local vault (~/.taskmem/route.json), ~/TaskMem Vault or ~/Documents/Obsidian Vault.",
+        "type": "string",
+        "default": "",
+        "placeholder": "/home/me/Documents/Obsidian Vault"
+      },
+      {
+        "key": "sshHost",
+        "title": "SSH host",
+        "description": "Another machine with a TaskMem vault (`user@host`, a host name or a ~/.ssh/config alias; no options or ports); empty uses tm-route's remote host. The key must log in without a prompt (ssh-agent) and the host must already be in known_hosts. Experimental: reading a vault over SSH may need extra troubleshooting (SSH keys, known_hosts, PATH on the host). See https://github.com/dev-6845284/tram-kit/blob/main/docs/ssh-vault.md",
+        "type": "string",
+        "default": "",
+        "placeholder": "me@workstation"
+      },
+      {
+        "key": "remoteTmPath",
+        "title": "TaskMem command (SSH host)",
+        "description": "Path of `tm` on the SSH host (absolute or ~/, named tm or taskmem), or just tm to use its PATH. Experimental: reading a vault over SSH may need extra troubleshooting (SSH keys, known_hosts, PATH on the host). See https://github.com/dev-6845284/tram-kit/blob/main/docs/ssh-vault.md",
+        "type": "string",
+        "default": "",
+        "placeholder": "/home/me/taskmem/.venv/bin/tm"
+      },
+      {
+        "key": "remoteVault",
+        "title": "Vault folder (SSH host)",
+        "description": "Folder that holds TaskMem/ and Projects/ on the SSH host (absolute or ~/). Experimental: reading a vault over SSH may need extra troubleshooting (SSH keys, known_hosts, PATH on the host). See https://github.com/dev-6845284/tram-kit/blob/main/docs/ssh-vault.md",
+        "type": "string",
+        "default": "",
+        "placeholder": "/home/me/Documents/Obsidian Vault"
+      },
+      {
+        "key": "realms",
+        "title": "Realms",
+        "description": "Comma-separated realms to show. Leave empty to show every realm.",
+        "type": "string",
+        "default": ""
+      },
+      {
+        "key": "motion",
+        "title": "Motion",
+        "description": "Animation in the panel: the pulse or sparkle of agents working now, gliding agents, fades, camera moves and snowfall. Follow system: still when the system asks for reduced motion (on Windows, Settings → Accessibility → Visual effects → Animation effects off). Always: animate anyway. Never: keep everything still.",
+        "type": "string",
+        "default": "auto",
+        "enum": [
+          "auto",
+          "always",
+          "never"
+        ],
+        "enumLabels": [
+          "Follow system",
+          "Always",
+          "Never"
+        ]
+      },
+      {
+        "key": "textSize",
+        "title": "Text size",
+        "description": "Size of the panel's text and the graph's labels. Follow Orca: the panel's own size, scaled only by Orca's UI zoom (Settings → Appearance). Follow editor font: as big as Orca's file editor font, editor zoom included. A percentage scales the panel's text from its default size.",
+        "type": "string",
+        "default": "orca",
+        "enum": [
+          "orca",
+          "editor",
+          "90",
+          "100",
+          "110",
+          "125",
+          "150"
+        ],
+        "enumLabels": [
+          "Follow Orca",
+          "Follow editor font",
+          "90%",
+          "100%",
+          "110%",
+          "125%",
+          "150%"
+        ]
+      },
+      {
+        "key": "highContrast",
+        "title": "High contrast graph",
+        "description": "Draws the graph's links, labels and faded notes (archived, cancelled, dimmed) with more contrast and thicker links, with any colour theme. Follow system: on when the system asks for more contrast or uses a contrast theme (forced colours, Windows: Settings → Accessibility → Contrast themes).",
+        "type": "string",
+        "default": "off",
+        "enum": [
+          "off",
+          "on",
+          "auto"
+        ],
+        "enumLabels": [
+          "Off",
+          "On",
+          "Follow system"
+        ]
+      },
+      {
+        "key": "statusBar",
+        "title": "Status bar",
+        "description": "TRAM's item in Orca's status bar: how many agents are working and how many wait for you (amber when one waits), with each agent's TaskMem task in its tooltip. Pressing it shows or hides the right sidebar, where TRAM is one of the tabs. While agents are active: hidden when no agent is working or waiting. Always: shows TRAM idle then. Off: never shown.",
+        "type": "string",
+        "default": "agents",
+        "enum": [
+          "agents",
+          "always",
+          "off"
+        ],
+        "enumLabels": [
+          "While agents are active",
+          "Always",
+          "Off"
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "id": "tram.toggleSidebar",
+        "title": "TRAM: Show or hide the right sidebar",
+        "action": "sidebar.right.toggle"
+      },
+      {
+        "id": "tram.openTasks",
+        "title": "TRAM: Open Orca Tasks",
+        "action": "view.tasks"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "tram.toggleSidebar",
+        "key": "Mod+Shift+K"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "agents",
+        "text": "TRAM",
+        "icon": "agent",
+        "tone": "neutral",
+        "tooltip": "TRAM Kit agents",
+        "command": "tram.toggleSidebar"
+      }
+    ],
+    "events": [
+      {
+        "on": "workspace.changed"
+      },
+      {
+        "on": "agent.status.changed"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    },
+    {
+      "kind": "settings:own"
+    },
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "agent:read"
+    }
+  ],
+  "author": {
+    "name": "dev-6845284",
+    "url": "https://github.com/dev-6845284"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/dev-6845284/tram-kit#readme",
+  "repository": "https://github.com/dev-6845284/tram-kit",
+  "cover": {
+    "path": "listing/cover.webp",
+    "alt": "TRAM Kit: tasks, memory and agents in one live graph, beside the panel's graph of a demo vault with two agents working"
+  },
+  "screenshots": [
+    {
+      "path": "listing/graph-dark.webp",
+      "alt": "The TRAM panel, dark theme: a demo vault's tree above a live graph of its tasks, memory facts and two working agents",
+      "caption": "Tasks, memory and agents in one graph",
+      "theme": "dark"
+    },
+    {
+      "path": "listing/graph-light.webp",
+      "alt": "The TRAM panel, light theme: a demo vault's tree above a live graph of its tasks, memory facts and two working agents",
+      "caption": "Tasks, memory and agents in one graph",
+      "theme": "light"
+    },
+    {
+      "path": "listing/note-dark.webp",
+      "alt": "Dark theme: a task's note with its state, progress and working agent; the graph highlights the task and its neighbours",
+      "caption": "Read a task's note and see who works on it",
+      "theme": "dark"
+    },
+    {
+      "path": "listing/note-light.webp",
+      "alt": "Light theme: a task's note with its state, progress and working agent; the graph highlights the task and its neighbours",
+      "caption": "Read a task's note and see who works on it",
+      "theme": "light"
+    }
+  ]
+}
