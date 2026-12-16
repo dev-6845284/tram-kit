@@ -13,8 +13,7 @@ itself. `src/contract.ts` mirrors it in TypeScript.
 TASKMEM_VAULT=<vault> tm export graph [--realm R]... [--archived] [--pretty] [--no-health]
 ```
 
-- Read-only and files-only: it uses `vault.load()` and the task index, never the dotpm API, never
-  the journal or the lock, and it never bumps `last_used`.
+- Read-only: it reads the vault files and the task index and changes nothing.
 - `--realm R` (repeatable) keeps only nodes of those realms (`global` is not added implicitly).
   Without it, every realm is exported.
 - `--archived` also exports archived notes (memory notes in an archive state or folder, tasks in
@@ -173,7 +172,7 @@ One forest over all exported nodes, used by the tree panel and for radial layout
 - session → the task it holds (`task`), else its realm (`up`); sub → its parent session or sub.
 - A node whose parent is missing from the export becomes a root (`tree_parent: null`); for example
   the first open wave after an archived one, when `--archived` is off.
-- Waves chain through `parent`, so the forest can be deep (14 levels on a real vault). Viewers may
+- Waves chain through `parent`, so the forest can be deep (over ten levels on a large vault). Viewers may
   show a project's waves flat, in chain order.
 - Sibling order: `order`, then kind rank, then title.
 
@@ -181,10 +180,9 @@ One forest over all exported nodes, used by the tree panel and for radial layout
 
 The contract string is `tram.graph/<major>` or `tram.graph/<major>.<minor>`. A minor version only adds fields;
 the reader ignores unknown fields and the minor number. `checkDoc` in `src/contract.ts` is the one place that
-checks the version (TaskMem design: `docs/vault-upgrade-design.md` §4.3 in the TaskMem repo).
+checks the version.
 
-- **Accepted majors: 1 and 2.** TaskMem exports `tram.graph/1.3` (TaskMem branch `task-lock`; `tram.graph/1.2`
-  from `memory-health`, `tram.graph/1.1` from `6ccf6af`, `tram.graph/1` before it), with the optional `producer: { taskmem, contract, vault_version, host }` block. Later 1.3 producers (TaskMem contract 1.4) may add `producer.tool_lease_hook` (boolean or null): whether the producing host's Claude Code user settings have TaskMem's PreToolUse hook (`tm hooks install --tool-lease`); null when unreadable, absent means unknown. The note view shows it as *Long-tool lease*.
+- **Accepted majors: 1 and 2.** Current TaskMem exports `tram.graph/1.4`, with the optional `producer: { taskmem, contract, vault_version, host }` block. Later 1.3 producers (TaskMem contract 1.4) may add `producer.tool_lease_hook` (boolean or null): whether the producing host's Claude Code user settings have TaskMem's PreToolUse hook (`tm hooks install --tool-lease`); null when unreadable, absent means unknown. The note view shows it as *Long-tool lease*.
 - **Minors are additive only**: a minor adds optional fields and never removes, renames or retypes one, so a /1
   reader reads every 1.x. `tram.graph/1.1` added `host` on session and sub nodes and `producer.host`. Without
   them (a /1 export, or sessions written by older hooks) the plugin keeps its /1 behaviour. `tram.graph/1.2`

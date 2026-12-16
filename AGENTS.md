@@ -29,8 +29,7 @@ Bump `version` in `orca-plugin.json` → commit → push `main` → `node tools/
 (`--dry-run` first). It refuses a dirty tree, another branch, `main` not equal to `origin/main`,
 a version already tagged or not above the newest `vX.Y.Z` tag, and failing validate/test/tsc or
 stale pinned Orca typings (`node tools/ci/orca-types.mjs update`, commit `tools/ci/orca-types`); then
-it pushes only the annotated tag `v<version>`. Machines update from tags (README "Releasing and
-updates"). Tagging and pushing still need the user's go-ahead.
+it pushes only the annotated tag `v<version>`. Machines update from tags (README "Updates", CONTRIBUTING "Release"). Tagging and pushing still need the user's go-ahead.
 
 ## Theme packages
 

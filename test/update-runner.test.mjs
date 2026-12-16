@@ -1,5 +1,5 @@
 // tools/updates/linux/orca-plugin-update.sh against a fake Orca CLI: the plugin status check after
-// an update (docs/orca-compat.md, step 6). No Orca, no network; notify-send is a stub that records.
+// an update (docs/orca-compat.md, "Detection"). No Orca, no network; notify-send is a stub that records.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'

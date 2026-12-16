@@ -1,4 +1,4 @@
-// engines.orca must stay an honest floor (docs/orca-compat.md, plan step 4): at least the newest
+// engines.orca must stay an honest floor (docs/orca-compat.md, "What TRAM Kit uses"): at least the newest
 // Orca release that offers every manifest field and host method TRAM Kit uses. Orca accepts only
 // `>=x.y.z`, so this floor is the one version promise we can make.
 //
