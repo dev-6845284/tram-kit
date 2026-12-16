@@ -10,7 +10,7 @@
     "@sigma/node-image": "4.0.2",
     "graphology": "0.26.0",
     "graphology-layout-forceatlas2": "0.10.1",
-    "sigma": "4.0.6"
+    "sigma": "4.1.0"
   },
   "devDependencies": {
     "@types/node": "26.6.11",
