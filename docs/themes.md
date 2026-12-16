@@ -2,16 +2,15 @@
 
 A guide for an AI agent (and readable by a person) that makes a custom theme for the TRAM panel in
 TRAM Kit ≥ 0.6.0. Follow it top to bottom; the short version is the checklist in
-[skills/tram-theme/SKILL.md](skills/tram-theme/SKILL.md). The design and its reasons are in
-[themes-proposal.md](themes-proposal.md); the full worked theme is [`themes/christmas/`](../themes/christmas).
+[skills/tram-theme/SKILL.md](skills/tram-theme/SKILL.md). The full worked theme is
+[`themes/christmas/`](../themes/christmas).
 
 ## 1. What a theme is
 
 A **theme package** is a `.zip` holding one `theme.json` and the `.svg` drawings it names. The
 person adds it with **Add theme…** in the panel's theme drawer (the palette button in the TRAM
 toolbar), which opens the system file picker; the plugin imports it next to the themes already
-added (up to 16; the bin removes one) and it is picked like any other theme. (TRAM Kit 0.6.0 had a
-`themePackage` path setting instead; a path left there is imported once at start and cleared.)
+added (up to 16; the bin removes one) and it is picked like any other theme.
 
 | A theme can change | A theme cannot change |
 |---|---|

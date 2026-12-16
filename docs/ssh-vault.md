@@ -6,10 +6,16 @@ server button in the panel header, or Settings → Plugins → TRAM Kit → Vaul
 troubleshooting before the first export comes through. Reading the vault on this computer is the
 supported path.
 
-How it works (details in the README, *Another machine*): the worker runs
+How it works: the worker runs
 `ssh -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=10 -T -- <host> sh -s` and
-sends one POSIX script on stdin that runs `TASKMEM_VAULT='<vault>' '<tm>' export graph`, reads notes
-with `realpath` and `head -c`, and polls for changes every 15 s with `find … -printf`.
+sends one POSIX script on stdin that runs `TASKMEM_VAULT='<vault>' '<tm>' export graph` (and
+`tm task brief` for Copy brief), reads notes with `realpath` and `head -c`, and polls for changes
+every 15 s with `find … -printf`. Everything it runs there is read-only. Empty settings are filled
+from tm-route's `~/.taskmem/route.json`. On Windows it uses the built-in
+`C:\Windows\System32\OpenSSH\ssh.exe`.
+
+Orca shows only the plugins installed on the computer it runs on, so a second desktop needs its own
+TRAM Kit install.
 
 ## Checklist
 
